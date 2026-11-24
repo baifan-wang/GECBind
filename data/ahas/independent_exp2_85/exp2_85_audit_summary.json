@@ -1,0 +1,80 @@
+{
+  "independent_exp2_85_total": 85,
+  "independent_exp2_exact": 82,
+  "independent_exp2_pseudo": 3,
+  "independent_exp2_no_imazapyr": 68,
+  "exp1_kept_in_train_unique_pairs": 18,
+  "exp1_excluded_wt_overlap_rows": 3,
+  "per_seed_split_counts": {
+    "20261112": {
+      "removed_exp2_overlap": {
+        "train": 11,
+        "val": 1,
+        "test": 2
+      },
+      "moved_exp1_to_train": 3,
+      "added_exp1_new_p17597_chlorimuron": 1,
+      "final_counts": {
+        "train": 1928,
+        "val": 236,
+        "test": 238
+      }
+    },
+    "20261113": {
+      "removed_exp2_overlap": {
+        "train": 9,
+        "val": 3,
+        "test": 2
+      },
+      "moved_exp1_to_train": 2,
+      "added_exp1_new_p17597_chlorimuron": 1,
+      "final_counts": {
+        "train": 1929,
+        "val": 235,
+        "test": 238
+      }
+    },
+    "20261114": {
+      "removed_exp2_overlap": {
+        "train": 11,
+        "val": 2,
+        "test": 1
+      },
+      "moved_exp1_to_train": 3,
+      "added_exp1_new_p17597_chlorimuron": 1,
+      "final_counts": {
+        "train": 1928,
+        "val": 237,
+        "test": 237
+      }
+    },
+    "20261115": {
+      "removed_exp2_overlap": {
+        "train": 10,
+        "val": 2,
+        "test": 2
+      },
+      "moved_exp1_to_train": 4,
+      "added_exp1_new_p17597_chlorimuron": 1,
+      "final_counts": {
+        "train": 1930,
+        "val": 237,
+        "test": 235
+      }
+    },
+    "20261116": {
+      "removed_exp2_overlap": {
+        "train": 13,
+        "val": 0,
+        "test": 1
+      },
+      "moved_exp1_to_train": 7,
+      "added_exp1_new_p17597_chlorimuron": 1,
+      "final_counts": {
+        "train": 1930,
+        "val": 235,
+        "test": 237
+      }
+    }
+  }
+}

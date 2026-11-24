@@ -1,0 +1,45 @@
+{
+  "project": "GECBind",
+  "full_name": "Graph-ESM-ChemBERTa Fusion for Protein-Ligand Binding Affinity Prediction",
+  "version": "v1.0.0",
+  "frozen_at": "2026-11-24T16:50:36",
+  "source_workspace": "D:\\ml\\gecbind_v2",
+  "release_archives": [
+    {
+      "file": "GECBind_pretrained_checkpoints_v1.0.0.tar.gz",
+      "files": 5,
+      "size_mb": 168.68,
+      "sha256": "f92eadf7f373fe8ba87983c8ba03ca6e3342032b68fd6609093a916842f03aff"
+    },
+    {
+      "file": "GECBind_ahas_exp2_85_checkpoints_v1.0.0.tar.gz",
+      "files": 30,
+      "size_mb": 1086.09,
+      "sha256": "607db0a3b8c531a067657f5e1ba2511b8395b1f03753f00293f70a6c7806b43f"
+    },
+    {
+      "file": "GECBind_ahas_remediation_checkpoints_v1.0.0.tar.gz",
+      "files": 30,
+      "size_mb": 1087.49,
+      "sha256": "a82c14280f0e591a5ddd48a4032b3c6e3e277388b1648ef2e9ae35f9598bc277"
+    },
+    {
+      "file": "GECBind_ic50_checkpoints_v1.0.0.tar.gz",
+      "files": 31,
+      "size_mb": 992.28,
+      "sha256": "51dfb7bc156ac068d26531963265a94fd886113752f6aabc536fdbaa620cbcf4"
+    },
+    {
+      "file": "GECBind_datasets_and_embeddings_v1.0.0.tar.gz",
+      "files": 11807,
+      "size_mb": 197.87,
+      "sha256": "5f039494563d2f588031185ee3b5824e84e8ab9f263aacf60f67cfc310f02ce3"
+    },
+    {
+      "file": "GECBind_paper_predictions_v1.0.0.tar.gz",
+      "files": 480,
+      "size_mb": 65.62,
+      "sha256": "454a47130f89ffd4e2276f4e5a2f9642dc466dbcb69ab4fdd0c993a2c760c698"
+    }
+  ]
+}

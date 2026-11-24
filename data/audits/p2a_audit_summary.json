@@ -1,0 +1,117 @@
+{
+  "restored_exact_count": 2,
+  "restored_records": [
+    {
+      "ml_sample_id": "AHAS_ECOLI_Sheet2_X50",
+      "cid": "C01",
+      "cell": "X50",
+      "Protein": "ecAHASII_S100Y",
+      "variant_as_source": "S100Y",
+      "Ligand": "HBLIG00293",
+      "ligand_as_source": "Sulfometuron-methyl",
+      "original_measurement": "9.53±0.24×10-2",
+      "Affinity_pKi": 1.0209071,
+      "docked_now": true,
+      "docking_energy_kcal_mol": -9.23324,
+      "graph_key": "ecAHASII_S100Y_HBLIG00293.graph",
+      "n_graph_nodes": 53,
+      "n_mutated_nodes": 1
+    },
+    {
+      "ml_sample_id": "AHAS_ECOLI_Sheet2_AD39",
+      "cid": "C02",
+      "cell": "AD39",
+      "Protein": "ecAHASII_V99Y",
+      "variant_as_source": "V99Y",
+      "Ligand": "HBLIG02474",
+      "ligand_as_source": "Flumetsalum",
+      "original_measurement": "1.48±1.87×10-4",
+      "Affinity_pKi": 3.82973828,
+      "docked_now": true,
+      "docking_energy_kcal_mol": -8.45136,
+      "graph_key": "ecAHASII_V99Y_HBLIG02474.graph",
+      "n_graph_nodes": 42,
+      "n_mutated_nodes": 1
+    }
+  ],
+  "already_present_ecoli_wt_anchors": [
+    {
+      "ml_sample_id": "AHAS_ECOLI_Sheet2_J71",
+      "Protein": "ecAHASII_WT",
+      "variant_as_source": "Wildtype",
+      "Ligand": "HBLIG05531",
+      "ligand_as_source": "Bensulfuron",
+      "original_measurement": "1.13±0.39×10-5",
+      "Affinity": 4.94692156
+    },
+    {
+      "ml_sample_id": "AHAS_ECOLI_Sheet2_L71",
+      "Protein": "ecAHASII_WT",
+      "variant_as_source": "Wildtype",
+      "Ligand": "HBLIG02317",
+      "ligand_as_source": "Nicosulfuron",
+      "original_measurement": "7.57±1.48×10-8",
+      "Affinity": 7.12090412
+    },
+    {
+      "ml_sample_id": "AHAS_ECOLI_Sheet2_N71",
+      "Protein": "ecAHASII_WT",
+      "variant_as_source": "Wildtype",
+      "Ligand": "HBLIG01544",
+      "ligand_as_source": "Ethoxysulfuron",
+      "original_measurement": "3.59±0.38×10-6",
+      "Affinity": 5.44490555
+    }
+  ],
+  "wt_anchor_note": "Bensulfuron, Nicosulfuron, Ethoxysulfuron WT anchors already exist under variant_as_source='Wildtype' (J71/L71/N71), so duplicate J2/L2/N2 rows were not added.",
+  "flagged_suspect_bounds_unmodified": [
+    {
+      "ml_sample_id": "AHAS_ECOLI_Sheet2_AB30",
+      "variant_as_source": "V99L",
+      "ligand_as_source": "Chlorsulfuron",
+      "original_measurement": ">1.67×10-5",
+      "Ki_mean_M": 1.67e-05,
+      "pKi_value_or_bound": 4.77728353,
+      "Affinity": 4.02729556
+    },
+    {
+      "ml_sample_id": "AHAS_ECOLI_Sheet2_F34",
+      "variant_as_source": "V99Q",
+      "ligand_as_source": "Florasulam",
+      "original_measurement": ">1.50×10-5",
+      "Ki_mean_M": 1.5e-05,
+      "pKi_value_or_bound": 4.82390874,
+      "Affinity": 3.81543949
+    },
+    {
+      "ml_sample_id": "AHAS_ECOLI_Sheet2_AD89",
+      "variant_as_source": "W464A",
+      "ligand_as_source": "Flumetsalum",
+      "original_measurement": ">9.19×10-5",
+      "Ki_mean_M": 9.19e-05,
+      "pKi_value_or_bound": 4.03668449,
+      "Affinity": 3.51459159
+    },
+    {
+      "ml_sample_id": "AHAS_ECOLI_Sheet2_AD98",
+      "variant_as_source": "W464L",
+      "ligand_as_source": "Flumetsalum",
+      "original_measurement": ">9.19×10-5",
+      "Ki_mean_M": 9.19e-05,
+      "pKi_value_or_bound": 4.03668449,
+      "Affinity": 2.61200185
+    }
+  ],
+  "suspect_note": "Verified against raw E.coli AHAS II.xlsx; values match source sheet verbatim with no independent second document, so flagged only and kept unchanged.",
+  "pose_graph_dict_cleaned": "D:\\ml\\gecbind_v2\\assets\\ahas_2448\\pose_graph_dict_cleaned.pkl",
+  "protein_graph_node_meta_cleaned": "D:\\ml\\gecbind_v2\\assets\\ahas_2448\\protein_graph_node_meta_cleaned.pkl",
+  "pose_graph_count": 2450,
+  "node_meta_key_count": 2450,
+  "seeds_written": [
+    20261112,
+    20261113,
+    20261114,
+    20261115,
+    20261116
+  ]
+}

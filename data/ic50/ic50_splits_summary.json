@@ -1,0 +1,278 @@
+{
+  "track_a_20261107": {
+    "train_exact_n": 7905,
+    "train_plus_pseudo_n": 8276,
+    "train_plus_pseudo_lt_n": 371,
+    "val_n": 979,
+    "test_n": 994
+  },
+  "track_b_5seed": {
+    "pool_rows": 10328,
+    "total_groups": 9052,
+    "strata_group_counts": {
+      "accase__mut=False": 6178,
+      "als_ahas__mut=False": 72,
+      "epsps__mut=False": 65,
+      "glutamine_synthetase__mut=False": 45,
+      "hppd__mut=False": 1974,
+      "pds__mut=False": 336,
+      "ppo__mut=False": 172,
+      "psii_d1__mut=False": 141,
+      "ppo__mut=True": 29,
+      "psii_d1__mut=True": 40
+    },
+    "max_bound_diff_vs_raw_ic50": 0.0,
+    "seeds": {
+      "20261112": {
+        "train": {
+          "n_total": 8240,
+          "n_exact": 7876,
+          "n_censored": 364,
+          "n_mutants": 55,
+          "by_family": {
+            "hppd": 1652,
+            "accase": 5396,
+            "pds": 488,
+            "psii_d1": 274,
+            "ppo": 195,
+            "glutamine_synthetase": 92,
+            "als_ahas": 78,
+            "epsps": 65
+          }
+        },
+        "val": {
+          "n_total": 1072,
+          "n_exact": 1033,
+          "n_censored": 39,
+          "n_mutants": 7,
+          "by_family": {
+            "accase": 718,
+            "hppd": 207,
+            "epsps": 8,
+            "als_ahas": 8,
+            "pds": 59,
+            "psii_d1": 34,
+            "glutamine_synthetase": 13,
+            "ppo": 25
+          }
+        },
+        "test": {
+          "n_total": 1016,
+          "n_exact": 969,
+          "n_censored": 47,
+          "n_mutants": 7,
+          "by_family": {
+            "accase": 678,
+            "hppd": 207,
+            "pds": 61,
+            "als_ahas": 9,
+            "ppo": 25,
+            "psii_d1": 23,
+            "epsps": 8,
+            "glutamine_synthetase": 5
+          }
+        }
+      },
+      "20261113": {
+        "train": {
+          "n_total": 8247,
+          "n_exact": 7886,
+          "n_censored": 361,
+          "n_mutants": 55,
+          "by_family": {
+            "hppd": 1653,
+            "accase": 5422,
+            "pds": 482,
+            "ppo": 197,
+            "psii_d1": 267,
+            "epsps": 67,
+            "als_ahas": 70,
+            "glutamine_synthetase": 89
+          }
+        },
+        "val": {
+          "n_total": 1040,
+          "n_exact": 996,
+          "n_censored": 44,
+          "n_mutants": 7,
+          "by_family": {
+            "psii_d1": 33,
+            "pds": 64,
+            "accase": 685,
+            "ppo": 25,
+            "hppd": 205,
+            "glutamine_synthetase": 8,
+            "als_ahas": 12,
+            "epsps": 8
+          }
+        },
+        "test": {
+          "n_total": 1041,
+          "n_exact": 996,
+          "n_censored": 45,
+          "n_mutants": 7,
+          "by_family": {
+            "hppd": 208,
+            "accase": 685,
+            "glutamine_synthetase": 13,
+            "pds": 62,
+            "ppo": 23,
+            "psii_d1": 31,
+            "als_ahas": 13,
+            "epsps": 6
+          }
+        }
+      },
+      "20261114": {
+        "train": {
+          "n_total": 8283,
+          "n_exact": 7930,
+          "n_censored": 353,
+          "n_mutants": 55,
+          "by_family": {
+            "hppd": 1660,
+            "accase": 5450,
+            "pds": 487,
+            "psii_d1": 258,
+            "ppo": 197,
+            "glutamine_synthetase": 88,
+            "epsps": 66,
+            "als_ahas": 77
+          }
+        },
+        "val": {
+          "n_total": 1023,
+          "n_exact": 967,
+          "n_censored": 56,
+          "n_mutants": 7,
+          "by_family": {
+            "accase": 670,
+            "hppd": 200,
+            "pds": 67,
+            "ppo": 23,
+            "glutamine_synthetase": 11,
+            "psii_d1": 36,
+            "epsps": 7,
+            "als_ahas": 9
+          }
+        },
+        "test": {
+          "n_total": 1022,
+          "n_exact": 981,
+          "n_censored": 41,
+          "n_mutants": 7,
+          "by_family": {
+            "accase": 672,
+            "hppd": 206,
+            "psii_d1": 37,
+            "pds": 54,
+            "ppo": 25,
+            "als_ahas": 9,
+            "epsps": 8,
+            "glutamine_synthetase": 11
+          }
+        }
+      },
+      "20261115": {
+        "train": {
+          "n_total": 8287,
+          "n_exact": 7922,
+          "n_censored": 365,
+          "n_mutants": 55,
+          "by_family": {
+            "hppd": 1652,
+            "accase": 5452,
+            "pds": 482,
+            "ppo": 195,
+            "psii_d1": 274,
+            "glutamine_synthetase": 90,
+            "epsps": 66,
+            "als_ahas": 76
+          }
+        },
+        "val": {
+          "n_total": 1034,
+          "n_exact": 999,
+          "n_censored": 35,
+          "n_mutants": 7,
+          "by_family": {
+            "accase": 684,
+            "psii_d1": 27,
+            "hppd": 205,
+            "pds": 64,
+            "glutamine_synthetase": 11,
+            "ppo": 25,
+            "als_ahas": 11,
+            "epsps": 7
+          }
+        },
+        "test": {
+          "n_total": 1007,
+          "n_exact": 957,
+          "n_censored": 50,
+          "n_mutants": 7,
+          "by_family": {
+            "accase": 656,
+            "hppd": 209,
+            "psii_d1": 30,
+            "pds": 62,
+            "ppo": 25,
+            "als_ahas": 8,
+            "glutamine_synthetase": 9,
+            "epsps": 8
+          }
+        }
+      },
+      "20261116": {
+        "train": {
+          "n_total": 8280,
+          "n_exact": 7921,
+          "n_censored": 359,
+          "n_mutants": 55,
+          "by_family": {
+            "hppd": 1648,
+            "accase": 5440,
+            "pds": 490,
+            "psii_d1": 276,
+            "ppo": 198,
+            "glutamine_synthetase": 87,
+            "epsps": 65,
+            "als_ahas": 76
+          }
+        },
+        "val": {
+          "n_total": 1032,
+          "n_exact": 983,
+          "n_censored": 49,
+          "n_mutants": 7,
+          "by_family": {
+            "hppd": 212,
+            "accase": 678,
+            "pds": 62,
+            "ppo": 24,
+            "glutamine_synthetase": 10,
+            "psii_d1": 28,
+            "als_ahas": 9,
+            "epsps": 9
+          }
+        },
+        "test": {
+          "n_total": 1016,
+          "n_exact": 974,
+          "n_censored": 42,
+          "n_mutants": 7,
+          "by_family": {
+            "accase": 674,
+            "hppd": 206,
+            "psii_d1": 27,
+            "pds": 56,
+            "ppo": 23,
+            "glutamine_synthetase": 13,
+            "als_ahas": 10,
+            "epsps": 7
+          }
+        }
+      }
+    }
+  }
+}

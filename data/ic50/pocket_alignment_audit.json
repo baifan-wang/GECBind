@@ -1,0 +1,641 @@
+{
+  "entries": [
+    {
+      "Protein": "HBPROT00093",
+      "UniProt": "HBPROT00093",
+      "target_family": "hppd",
+      "seq_len": 445,
+      "n_graph_nodes": 54,
+      "n_aligned_nodes": 54,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00242",
+      "UniProt": "HBPROT00242",
+      "target_family": "accase",
+      "seq_len": 2458,
+      "n_graph_nodes": 53,
+      "n_aligned_nodes": 53,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00174",
+      "UniProt": "HBPROT00174",
+      "target_family": "pds",
+      "seq_len": 502,
+      "n_graph_nodes": 58,
+      "n_aligned_nodes": 58,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00002",
+      "UniProt": "HBPROT00002",
+      "target_family": "psii_d1",
+      "seq_len": 353,
+      "n_graph_nodes": 40,
+      "n_aligned_nodes": 38,
+      "n_skipped_hetero_or_unaligned": 2,
+      "max_nn_dist": 2e-05
+    },
+    {
+      "Protein": "HBPROT00184",
+      "UniProt": "HBPROT00184",
+      "target_family": "ppo",
+      "seq_len": 544,
+      "n_graph_nodes": 44,
+      "n_aligned_nodes": 44,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00163_FULL_A0A1D6EDR6",
+      "UniProt": "HBPROT00163_FULL_A0A1D6EDR6",
+      "target_family": "accase",
+      "seq_len": 2325,
+      "n_graph_nodes": 38,
+      "n_aligned_nodes": 38,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00268",
+      "UniProt": "HBPROT00268",
+      "target_family": "accase",
+      "seq_len": 2346,
+      "n_graph_nodes": 45,
+      "n_aligned_nodes": 45,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00077",
+      "UniProt": "HBPROT00077",
+      "target_family": "hppd",
+      "seq_len": 393,
+      "n_graph_nodes": 52,
+      "n_aligned_nodes": 52,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00149",
+      "UniProt": "HBPROT00149",
+      "target_family": "hppd",
+      "seq_len": 393,
+      "n_graph_nodes": 50,
+      "n_aligned_nodes": 50,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00173",
+      "UniProt": "HBPROT00173",
+      "target_family": "accase",
+      "seq_len": 2345,
+      "n_graph_nodes": 54,
+      "n_aligned_nodes": 54,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 2e-05
+    },
+    {
+      "Protein": "HBPROT00022",
+      "UniProt": "HBPROT00022",
+      "target_family": "hppd",
+      "seq_len": 393,
+      "n_graph_nodes": 52,
+      "n_aligned_nodes": 52,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 2e-05
+    },
+    {
+      "Protein": "HBPROT00269",
+      "UniProt": "HBPROT00269",
+      "target_family": "accase",
+      "seq_len": 2185,
+      "n_graph_nodes": 55,
+      "n_aligned_nodes": 55,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 2e-05
+    },
+    {
+      "Protein": "HBPROT00050",
+      "UniProt": "HBPROT00050",
+      "target_family": "psii_d1",
+      "seq_len": 352,
+      "n_graph_nodes": 26,
+      "n_aligned_nodes": 26,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00130",
+      "UniProt": "HBPROT00130",
+      "target_family": "accase",
+      "seq_len": 839,
+      "n_graph_nodes": 53,
+      "n_aligned_nodes": 53,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00097",
+      "UniProt": "HBPROT00097",
+      "target_family": "ppo",
+      "seq_len": 535,
+      "n_graph_nodes": 46,
+      "n_aligned_nodes": 46,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00231",
+      "UniProt": "HBPROT00231",
+      "target_family": "glutamine_synthetase",
+      "seq_len": 423,
+      "n_graph_nodes": 41,
+      "n_aligned_nodes": 41,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00042",
+      "UniProt": "HBPROT00042",
+      "target_family": "epsps",
+      "seq_len": 427,
+      "n_graph_nodes": 54,
+      "n_aligned_nodes": 54,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00121",
+      "UniProt": "HBPROT00121",
+      "target_family": "als_ahas",
+      "seq_len": 670,
+      "n_graph_nodes": 51,
+      "n_aligned_nodes": 51,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00038",
+      "UniProt": "HBPROT00038",
+      "target_family": "hppd",
+      "seq_len": 393,
+      "n_graph_nodes": 55,
+      "n_aligned_nodes": 55,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00280",
+      "UniProt": "HBPROT00280",
+      "target_family": "accase",
+      "seq_len": 2308,
+      "n_graph_nodes": 44,
+      "n_aligned_nodes": 44,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00081",
+      "UniProt": "HBPROT00081",
+      "target_family": "accase",
+      "seq_len": 2432,
+      "n_graph_nodes": 53,
+      "n_aligned_nodes": 53,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00119",
+      "UniProt": "HBPROT00119",
+      "target_family": "psii_d1",
+      "seq_len": 352,
+      "n_graph_nodes": 44,
+      "n_aligned_nodes": 41,
+      "n_skipped_hetero_or_unaligned": 3,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00024",
+      "UniProt": "HBPROT00024",
+      "target_family": "accase",
+      "seq_len": 2448,
+      "n_graph_nodes": 51,
+      "n_aligned_nodes": 51,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 2e-05
+    },
+    {
+      "Protein": "HBPROT00117",
+      "UniProt": "HBPROT00117",
+      "target_family": "accase",
+      "seq_len": 2256,
+      "n_graph_nodes": 53,
+      "n_aligned_nodes": 53,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00124",
+      "UniProt": "HBPROT00124",
+      "target_family": "als_ahas",
+      "seq_len": 664,
+      "n_graph_nodes": 56,
+      "n_aligned_nodes": 56,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00095",
+      "UniProt": "HBPROT00095",
+      "target_family": "accase",
+      "seq_len": 929,
+      "n_graph_nodes": 41,
+      "n_aligned_nodes": 41,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00261",
+      "UniProt": "HBPROT00261",
+      "target_family": "accase",
+      "seq_len": 2455,
+      "n_graph_nodes": 54,
+      "n_aligned_nodes": 54,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 2e-05
+    },
+    {
+      "Protein": "HBPROT00240",
+      "UniProt": "HBPROT00240",
+      "target_family": "pds",
+      "seq_len": 474,
+      "n_graph_nodes": 59,
+      "n_aligned_nodes": 59,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00273",
+      "UniProt": "HBPROT00273",
+      "target_family": "accase",
+      "seq_len": 2308,
+      "n_graph_nodes": 53,
+      "n_aligned_nodes": 53,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00233",
+      "UniProt": "HBPROT00233",
+      "target_family": "als_ahas",
+      "seq_len": 583,
+      "n_graph_nodes": 57,
+      "n_aligned_nodes": 57,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00028",
+      "UniProt": "HBPROT00028",
+      "target_family": "glutamine_synthetase",
+      "seq_len": 428,
+      "n_graph_nodes": 40,
+      "n_aligned_nodes": 40,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00219",
+      "UniProt": "HBPROT00219",
+      "target_family": "als_ahas",
+      "seq_len": 604,
+      "n_graph_nodes": 56,
+      "n_aligned_nodes": 56,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00175",
+      "UniProt": "HBPROT00175",
+      "target_family": "ppo",
+      "seq_len": 534,
+      "n_graph_nodes": 58,
+      "n_aligned_nodes": 58,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00118",
+      "UniProt": "HBPROT00118",
+      "target_family": "accase",
+      "seq_len": 2345,
+      "n_graph_nodes": 55,
+      "n_aligned_nodes": 55,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 2e-05
+    },
+    {
+      "Protein": "HBPROT00089",
+      "UniProt": "HBPROT00089",
+      "target_family": "als_ahas",
+      "seq_len": 638,
+      "n_graph_nodes": 55,
+      "n_aligned_nodes": 55,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00181",
+      "UniProt": "HBPROT00181",
+      "target_family": "ppo",
+      "seq_len": 534,
+      "n_graph_nodes": 59,
+      "n_aligned_nodes": 59,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00076",
+      "UniProt": "HBPROT00076",
+      "target_family": "psii_d1",
+      "seq_len": 352,
+      "n_graph_nodes": 41,
+      "n_aligned_nodes": 39,
+      "n_skipped_hetero_or_unaligned": 2,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00004",
+      "UniProt": "HBPROT00004",
+      "target_family": "psii_d1",
+      "seq_len": 353,
+      "n_graph_nodes": 40,
+      "n_aligned_nodes": 36,
+      "n_skipped_hetero_or_unaligned": 4,
+      "max_nn_dist": 2e-05
+    },
+    {
+      "Protein": "HBPROT00125",
+      "UniProt": "HBPROT00125",
+      "target_family": "ppo",
+      "seq_len": 537,
+      "n_graph_nodes": 47,
+      "n_aligned_nodes": 47,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00094",
+      "UniProt": "HBPROT00094",
+      "target_family": "glutamine_synthetase",
+      "seq_len": 356,
+      "n_graph_nodes": 45,
+      "n_aligned_nodes": 45,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00170",
+      "UniProt": "HBPROT00170",
+      "target_family": "glutamine_synthetase",
+      "seq_len": 469,
+      "n_graph_nodes": 35,
+      "n_aligned_nodes": 35,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00067",
+      "UniProt": "HBPROT00067",
+      "target_family": "accase",
+      "seq_len": 941,
+      "n_graph_nodes": 53,
+      "n_aligned_nodes": 53,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00182",
+      "UniProt": "HBPROT00182",
+      "target_family": "ppo",
+      "seq_len": 534,
+      "n_graph_nodes": 61,
+      "n_aligned_nodes": 61,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00124__REF_C0L093_HBPROT00124_HBLIG02474",
+      "UniProt": "HBPROT00124",
+      "target_family": "als_ahas",
+      "seq_len": 664,
+      "n_graph_nodes": 56,
+      "n_aligned_nodes": 56,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00054",
+      "UniProt": "HBPROT00054",
+      "target_family": "ppo",
+      "seq_len": 534,
+      "n_graph_nodes": 76,
+      "n_aligned_nodes": 76,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00086",
+      "UniProt": "HBPROT00086",
+      "target_family": "pds",
+      "seq_len": 502,
+      "n_graph_nodes": 58,
+      "n_aligned_nodes": 58,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00196",
+      "UniProt": "HBPROT00196",
+      "target_family": "als_ahas",
+      "seq_len": 687,
+      "n_graph_nodes": 64,
+      "n_aligned_nodes": 64,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00248",
+      "UniProt": "HBPROT00248",
+      "target_family": "ppo",
+      "seq_len": 534,
+      "n_graph_nodes": 64,
+      "n_aligned_nodes": 64,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00151",
+      "UniProt": "HBPROT00151",
+      "target_family": "ppo",
+      "seq_len": 536,
+      "n_graph_nodes": 46,
+      "n_aligned_nodes": 46,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00183",
+      "UniProt": "HBPROT00183",
+      "target_family": "psii_d1",
+      "seq_len": 352,
+      "n_graph_nodes": 44,
+      "n_aligned_nodes": 41,
+      "n_skipped_hetero_or_unaligned": 3,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00132",
+      "UniProt": "HBPROT00132",
+      "target_family": "ppo",
+      "seq_len": 534,
+      "n_graph_nodes": 68,
+      "n_aligned_nodes": 68,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00139",
+      "UniProt": "HBPROT00139",
+      "target_family": "als_ahas",
+      "seq_len": 638,
+      "n_graph_nodes": 56,
+      "n_aligned_nodes": 56,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00160",
+      "UniProt": "HBPROT00160",
+      "target_family": "ppo",
+      "seq_len": 534,
+      "n_graph_nodes": 63,
+      "n_aligned_nodes": 63,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00075",
+      "UniProt": "HBPROT00075",
+      "target_family": "als_ahas",
+      "seq_len": 516,
+      "n_graph_nodes": 51,
+      "n_aligned_nodes": 51,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00010",
+      "UniProt": "HBPROT00010",
+      "target_family": "ppo",
+      "seq_len": 534,
+      "n_graph_nodes": 60,
+      "n_aligned_nodes": 60,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00211",
+      "UniProt": "HBPROT00211",
+      "target_family": "psii_d1",
+      "seq_len": 352,
+      "n_graph_nodes": 44,
+      "n_aligned_nodes": 41,
+      "n_skipped_hetero_or_unaligned": 3,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00072",
+      "UniProt": "HBPROT00072",
+      "target_family": "glutamine_synthetase",
+      "seq_len": 431,
+      "n_graph_nodes": 44,
+      "n_aligned_nodes": 44,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00253",
+      "UniProt": "HBPROT00253",
+      "target_family": "accase",
+      "seq_len": 929,
+      "n_graph_nodes": 53,
+      "n_aligned_nodes": 53,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00124",
+      "UniProt": "HBPROT00124",
+      "target_family": "als_ahas",
+      "seq_len": 664,
+      "n_graph_nodes": 56,
+      "n_aligned_nodes": 56,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00009",
+      "UniProt": "HBPROT00009",
+      "target_family": "glutamine_synthetase",
+      "seq_len": 356,
+      "n_graph_nodes": 46,
+      "n_aligned_nodes": 46,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    },
+    {
+      "Protein": "HBPROT00274",
+      "UniProt": "HBPROT00274",
+      "target_family": "ppo",
+      "seq_len": 534,
+      "n_graph_nodes": 62,
+      "n_aligned_nodes": 62,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 0.0
+    },
+    {
+      "Protein": "HBPROT00124__REF_P09114_HBPROT00124_HBLIG06289",
+      "UniProt": "HBPROT00124",
+      "target_family": "als_ahas",
+      "seq_len": 664,
+      "n_graph_nodes": 56,
+      "n_aligned_nodes": 56,
+      "n_skipped_hetero_or_unaligned": 0,
+      "max_nn_dist": 1e-05
+    }
+  ],
+  "n_uniprots": 59,
+  "n_mutants": 12,
+  "n_gt1022": 12,
+  "mutant_delta_norms": {
+    "HBPROT00010": 0.46252,
+    "HBPROT00054": 0.43477,
+    "HBPROT00076": 0.97021,
+    "HBPROT00119": 0.23899,
+    "HBPROT00132": 0.53212,
+    "HBPROT00175": 0.93014,
+    "HBPROT00181": 0.97261,
+    "HBPROT00182": 0.56864,
+    "HBPROT00183": 0.33983,
+    "HBPROT00211": 0.27622,
+    "HBPROT00248": 0.47755,
+    "HBPROT00274": 0.40725
+  }
+}

@@ -1,0 +1,21 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local foundation models (download separately from HuggingFace)
+esm2_t33_650M_UR50D/
+ChemBERTa-100M-MLM/
+
+# Large unpacked release assets (downloaded from GitHub Release v1.0.0)
+assets/
+checkpoints/
+runs/
+*.pth
+*.pt
+*.pkl
+*.tar.gz
+*.zip
