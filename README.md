@@ -67,13 +67,17 @@ pytest tests/
 
 ## 4. Downloading Frozen Data, Embeddings, Checkpoints, and Predictions (Release `v1.0.0`)
 
-Large binary assets are packaged into six archives attached to **GitHub Release `v1.0.0`** to keep `git clone` lightweight. Download and unpack them directly in the repository root:
+Large binary assets are packaged into ten archives attached to **GitHub Release `v1.0.0`** to keep `git clone` lightweight. Download and unpack them directly in the repository root:
 
 | Archive | Contents | Unpacks To |
 |---|---|---|
 | `GECBind_pretrained_checkpoints_v1.0.0.tar.gz` | AutoDock Vina docking (`docking_pretrain_full`, `docking_pg_pretrain_full`), BindingNet v2 $K_d/K_i$ & $\text{IC}_{50}$, and combined-recipe `Docking → Kd/Ki` checkpoints | `checkpoints/`, `runs/bindingnet_kdki_docking_v2/` |
-| `GECBind_ahas_exp2_85_checkpoints_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for all six `splits_exp2_85` arms (including primary **Docking + 70D**, **Ki/Kd + 70D**, and **From-Scratch GECBind**) | `runs/p2{e,f,s}_*` |
-| `GECBind_ahas_remediation_checkpoints_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for `splits_cleaned` remediation (`p2b_*`), `+507 non-AHAS` control (`p2c_*`), and two-stage transfer (`p2g_*`) | `runs/p2{b,c,g}_*` |
+| `GECBind_ahas_exp2_85_docking_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for primary **Docking + 70D (`m=0.0`)** and **Docking + 66D (`m=0.5`)** on `splits_exp2_85` | `runs/p2f_docking_p1{a,b}_*` |
+| `GECBind_ahas_exp2_85_dockpg_scratch_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for `Docking_pg + 66D` and **From-Scratch GECBind (70D, `m=0.0`)** on `splits_exp2_85` | `runs/p2f_docking_pg_*`, `runs/p2s_scratch_*` |
+| `GECBind_ahas_exp2_85_kikd_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for `BindingNet Kd/Ki` initialization (`66D` & `70D`) on `splits_exp2_85` | `runs/p2e_*` |
+| `GECBind_ahas_remediation_p2b_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for `splits_cleaned` AHAS remediation (`66D` & `70D`) | `runs/p2b_*` |
+| `GECBind_ahas_remediation_p2c_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for the `+507 non-AHAS` WT augmentation control | `runs/p2c_*` |
+| `GECBind_ahas_twostage_p2g_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for two-stage `Docking → Kd/Ki → AHAS` transfer | `runs/p2g_*` |
 | `GECBind_ic50_checkpoints_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for Track B (`B0–B3` + `Docking B1`) and Track A across eight herbicide target families | `runs/ic50_track_*` |
 | `GECBind_datasets_and_embeddings_v1.0.0.tar.gz` | Curated AHAS (`splits_cleaned`, `splits_exp2_85`, `ind35`, `exp2_85`, docked 3D poses, receptors, `pose_graph_dict*.pkl`, `embedding_cache/`) and eight-family `ic50_10328` splits, reference pocket graphs, and LM caches | `assets/ahas_2448/`, `assets/ic50_10328/` |
 | `GECBind_paper_predictions_v1.0.0.tar.gz` | Row-level validation, test, and external prediction CSVs + `training_report.json` + `breakdown.json` for all paper arms and summary JSON tables | `runs/`, `manuscript/tables/` |

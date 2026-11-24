@@ -6,28 +6,40 @@
   "source_workspace": "D:\\ml\\gecbind_v2",
   "release_archives": [
     {
-      "file": "GECBind_pretrained_checkpoints_v1.0.0.tar.gz",
-      "files": 5,
-      "size_mb": 168.68,
-      "sha256": "f92eadf7f373fe8ba87983c8ba03ca6e3342032b68fd6609093a916842f03aff"
+      "file": "GECBind_ahas_exp2_85_docking_v1.0.0.tar.gz",
+      "files": 10,
+      "size_mb": 362.17,
+      "sha256": "93b20b2ccfc0b6cca463515f621a6476328d1aee35187dad1fb39ea83d9cc9da"
     },
     {
-      "file": "GECBind_ahas_exp2_85_checkpoints_v1.0.0.tar.gz",
-      "files": 30,
-      "size_mb": 1086.09,
-      "sha256": "607db0a3b8c531a067657f5e1ba2511b8395b1f03753f00293f70a6c7806b43f"
+      "file": "GECBind_ahas_exp2_85_dockpg_scratch_v1.0.0.tar.gz",
+      "files": 10,
+      "size_mb": 361.46,
+      "sha256": "d86d6974b52555edc380c16c28ef820288c5eacf591d7adf0f92a479652652dc"
     },
     {
-      "file": "GECBind_ahas_remediation_checkpoints_v1.0.0.tar.gz",
-      "files": 30,
-      "size_mb": 1087.49,
-      "sha256": "a82c14280f0e591a5ddd48a4032b3c6e3e277388b1648ef2e9ae35f9598bc277"
+      "file": "GECBind_ahas_exp2_85_kikd_v1.0.0.tar.gz",
+      "files": 10,
+      "size_mb": 362.51,
+      "sha256": "66c667a42b65b45d67acc9e78e6d6bac492c845c54d9b3c97f0cc43b3c0febcf"
     },
     {
-      "file": "GECBind_ic50_checkpoints_v1.0.0.tar.gz",
-      "files": 31,
-      "size_mb": 992.28,
-      "sha256": "51dfb7bc156ac068d26531963265a94fd886113752f6aabc536fdbaa620cbcf4"
+      "file": "GECBind_ahas_remediation_p2b_v1.0.0.tar.gz",
+      "files": 10,
+      "size_mb": 362.61,
+      "sha256": "523fa77a447604fbd4876011d1ee6fb6883d68ad134c8e2f01bb0b3be7f5d8ee"
+    },
+    {
+      "file": "GECBind_ahas_remediation_p2c_v1.0.0.tar.gz",
+      "files": 10,
+      "size_mb": 362.32,
+      "sha256": "f703214ce4c312f1eae847c444e1c18312ad4db543e29b70d5c1d294b2e14fe2"
+    },
+    {
+      "file": "GECBind_ahas_twostage_p2g_v1.0.0.tar.gz",
+      "files": 10,
+      "size_mb": 362.53,
+      "sha256": "5670a80a01e776a6cb13b5d3359f78e358a3e01baa234e3f6a3f3b58416063bf"
     },
     {
       "file": "GECBind_datasets_and_embeddings_v1.0.0.tar.gz",
@@ -36,10 +48,22 @@
       "sha256": "5f039494563d2f588031185ee3b5824e84e8ab9f263aacf60f67cfc310f02ce3"
     },
     {
+      "file": "GECBind_ic50_checkpoints_v1.0.0.tar.gz",
+      "files": 31,
+      "size_mb": 992.28,
+      "sha256": "51dfb7bc156ac068d26531963265a94fd886113752f6aabc536fdbaa620cbcf4"
+    },
+    {
       "file": "GECBind_paper_predictions_v1.0.0.tar.gz",
       "files": 480,
       "size_mb": 65.62,
       "sha256": "454a47130f89ffd4e2276f4e5a2f9642dc466dbcb69ab4fdd0c993a2c760c698"
+    },
+    {
+      "file": "GECBind_pretrained_checkpoints_v1.0.0.tar.gz",
+      "files": 5,
+      "size_mb": 168.68,
+      "sha256": "f92eadf7f373fe8ba87983c8ba03ca6e3342032b68fd6609093a916842f03aff"
     }
   ]
 }
