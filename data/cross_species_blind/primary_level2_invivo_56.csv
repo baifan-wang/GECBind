@@ -1,0 +1,57 @@
+﻿target_id,tier,organism,herbicide_id,herbicide_en,chem_family,bioassay_level,metric,value,units,invivo_outcome,biological_mechanism,provenance,accession,extra_mutations,pred_ens
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG01544,Ethoxysulfuron,SU,Microbial_WholeCell,MIC50,13.0,uM,Active,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,P07342,,5.56970438
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG07918,Chlorimuron-ethyl,SU,Microbial_WholeCell,MIC50,19.5,uM,Active,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,P07342,,7.137790440000001
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG00293,Sulfometuron-methyl,SU,Microbial_WholeCell,MIC50,19.5,uM,Active,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,P07342,,5.344650400000001
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG05531,Bensulfuron-methyl,SU,Microbial_WholeCell,MIC50,20.8,uM,Active,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,P07342,,4.68214478
+TGT_F01,Fungi,Saccharomyces cerevisiae,Pyrazosulfuron-ethyl,Pyrazosulfuron-ethyl,SU,Microbial_WholeCell,MIC50,41.7,uM,Active,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,P07342,,5.74813236
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG03812,Chlorsulfuron,SU,Microbial_WholeCell,MIC50,117.0,uM,Weak,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,P07342,,5.67782468
+TGT_F02,Fungi,Candida albicans,HBLIG07918,Chlorimuron-ethyl,SU,Microbial_WholeCell,MIC50,2.0,uM,Active,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,PDB_6DEK,,7.2027329600000005
+TGT_F02,Fungi,Candida albicans,HBLIG01544,Ethoxysulfuron,SU,Microbial_WholeCell,MIC50,2.0,uM,Active,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,PDB_6DEK,,5.52406444
+TGT_F02,Fungi,Candida albicans,Sulfometuron,Sulfometuron-acid,SU,Microbial_WholeCell,MIC,27.4,uM,Active,Target_Direct_BCAA,CHEMBL1145483_10ug_mL,PDB_6DEK,,5.44109858
+TGT_F02,Fungi,Candida albicans,HBLIG05531,Bensulfuron-methyl,SU,Microbial_WholeCell,MIC50,62.0,uM,Moderate,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,PDB_6DEK,,4.70355142
+TGT_F02,Fungi,Candida albicans,Pyrazosulfuron-ethyl,Pyrazosulfuron-ethyl,SU,Microbial_WholeCell,MIC50,62.0,uM,Moderate,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,PDB_6DEK,,5.71829282
+TGT_F02,Fungi,Candida albicans,HBLIG03812,Chlorsulfuron,SU,Microbial_WholeCell,MIC50,156.0,uM,Weak,Target_Direct_BCAA,CHEMBL2311498|PMID:23237384,PDB_6DEK,,5.753417139999999
+TGT_F02,Fungi,Candida albicans,HBLIG06146,Pyrithiobac-sodium,PTB,Microbial_WholeCell,MIC,306.0,>uM_Inactive,Inactive,Target_Insensitive_R199T,CHEMBL4390648_>100ug_mL,PDB_6DEK,,4.68484188
+TGT_F04,Fungi,Cryptococcus neoformans,HBLIG00293,Sulfometuron-methyl,SU,Microbial_WholeCell,MIC80,17100.0,uM,Inactive,Target_Insensitive_P197A_M572E,CHEMBL2311498|PMID:15133116,Q5KPJ5,,5.23201088
+TGT_F04,Fungi,Cryptococcus neoformans,HBLIG07918,Chlorimuron-ethyl,SU,Microbial_WholeCell,MIC50,2.0,uM,Active,Target_Direct_BCAA,PMID:30249642_PNAS2018,Q5KPJ5,,7.10379248
+TGT_B14,Bacteria,Mycobacterium tuberculosis,HBLIG03500,Florasulam,TP,Microbial_WholeCell,MIC,0.5,uM,Active,Target_Direct_BCAA,PMID:40214257_ACSInfectDis2025,P9WG41,,6.13740296
+TGT_B14,Bacteria,Mycobacterium tuberculosis,HBLIG02474,Flumetsulam,TP,Microbial_WholeCell,IC50_7H9,6.95,uM,Active,Target_Direct_BCAA,PubChem_CID91759_H37Rv,P9WG41,,5.1004122
+TGT_B14,Bacteria,Mycobacterium tuberculosis,HBLIG00293,Sulfometuron-methyl,SU,Microbial_WholeCell,MIC,27.4,uM,Active,Target_Direct_BCAA,CHEMBL3425445_10ug_mL|PMID:22057598,P9WG41,,4.584691019999999
+TGT_B14,Bacteria,Mycobacterium tuberculosis,HBLIG03812,Chlorsulfuron,SU,Microbial_WholeCell,HTS_IC50,50.0,>uM_Inactive,Inactive,Target_Weak_P197G,PubChem_CID47491_H37Rv_Inactive,P9WG41,,5.208911120000001
+TGT_B14,Bacteria,Mycobacterium tuberculosis,HBLIG03641,Imazaquin,IMI,Microbial_WholeCell,HTS_IC50,50.0,>uM_Inactive,Inactive,Target_Insensitive_IMI,PubChem_CID54739_H37Rv_Inactive,P9WG41,,4.809646020000001
+TGT_B04,Bacteria,Salmonella typhimurium,HBLIG03812,Chlorsulfuron,SU,Microbial_WholeCell,HTS_IC50,50.0,>uM_Inactive,Inactive,Isozyme_Bypass_IlvI_P197A,PubChem_CID47491_Salmonella_Inactive,P40811,,2.89872546
+TGT_B04,Bacteria,Salmonella typhimurium,HBLIG02474,Flumetsulam,TP,Microbial_WholeCell,HTS_IC50,50.0,>uM_Inactive,Inactive,Isozyme_Bypass_IlvI,PubChem_CID91759_Salmonella_Inactive,P40811,,3.12787612
+TGT_B04,Bacteria,Salmonella typhimurium,HBLIG03641,Imazaquin,IMI,Microbial_WholeCell,HTS_IC50,50.0,>uM_Inactive,Inactive,Isozyme_Bypass_IlvI,PubChem_CID54739_Salmonella_Inactive,P40811,,3.13064812
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),HBLIG03812,Chlorsulfuron,SU,Plant_WholeOrganism,LD50,0.625,<g/ha,Active_Susceptible,Target_Sensitive_NoDetox,ChEMBL_WARR7_WildRadish,A0A6J0MG41,,5.05670188
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),Imazamox,Imazamox,IMI,Plant_WholeOrganism,LD50,11.7,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,ChEMBL_WARR7_WildRadish,A0A6J0MG41,,4.949125619999999
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),HBLIG01788,Imazapyr,IMI,Plant_WholeOrganism,LD50,63.0,<g/ha,Active_Susceptible,Target_Sensitive_NoDetox,ChEMBL_WARR7_WildRadish,A0A6J0MG41,,4.43524022
+TGT_W02,Weed_WT,Avena fatua / sterilis (WT),Imazamox,Imazamox,IMI,Plant_WholeOrganism,GR50,11.0,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,ChEMBL_Avena_GR50,A0A060GVA9,,4.64492162
+TGT_W02,Weed_WT,Avena fatua (WT),HBLIG03504,Flucarbazone-sodium,SCT,Plant_WholeOrganism,FieldRate,20.0,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,HRAC_WheatWildOatControl,A0A060GVA9,,5.7088226
+TGT_W02,Weed_WT,Avena fatua (WT),HBLIG02232,Propoxycarbazone-sodium,SCT,Plant_WholeOrganism,FieldRate,30.0,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,HRAC_WheatWildOatControl,A0A060GVA9,,5.230036199999999
+TGT_W07,Weed_WT,Cyperus difformis / serotinus (WT),Pyrazosulfuron-ethyl,Pyrazosulfuron-ethyl,SU,Plant_WholeOrganism,I75,1.9,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,ChEMBL_Cyperus_I75,A2T9R9,,4.44906852
+TGT_W07,Weed_WT,Cyperus difformis (WT),HBLIG05531,Bensulfuron-methyl,SU,Plant_WholeOrganism,FieldRate,45.0,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,PMID:24760819_PaddySedge,A2T9R9,,4.04477154
+TGT_W08,Weed_WT,Echinochloa crus-galli (WT),penoxsulam,Penoxsulam,TP,Plant_WholeOrganism,FieldRate,30.0,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,PMID:29440497_RiceBarnyardgrass,A0A0D6A5E6,,6.33590384
+TGT_W08,Weed_WT,Echinochloa crus-galli (WT),HBLIG02040,Bispyribac-sodium,PTB,Plant_WholeOrganism,FieldRate,30.0,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,SciChinaChem2013_Bispyribac,A0A0D6A5E6,,6.63500832
+TGT_W04,Weed_WT,Xanthium strumarium (WT),HBLIG07918,Chlorimuron-ethyl,SU,Plant_WholeOrganism,ED90,12.0,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,ChEMBL_Xanthium_ED90,Q41717,,6.821788840000001
+TGT_W05,Weed_WT,Chenopodium album (WT),HBLIG00283,Metsulfuron-methyl,SU,Plant_WholeOrganism,GI90,5.0,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,ChEMBL_Chenopodium_GI,A0A5B9A0D2,,5.73259682
+TGT_W06,Weed_WT,Amaranthus retroflexus (WT),HBLIG02474,Flumetsulam,TP,Plant_WholeOrganism,GI90,50.0,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,ChEMBL_Amaranthus_GI,A0A7D5K078,,5.4352721200000005
+TGT_C06,Crop_WT,Brassica napus (WT Oilseed Rape),HBLIG03812,Chlorsulfuron,SU,Plant_WholeOrganism,Gametocide_Injury,0.09,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,PMID:32046649_BMCPlantBiol2020,P27818,,5.03843116
+TGT_C06,Crop_WT,Brassica napus (WT Oilseed Rape),HBLIG02317,Nicosulfuron,SU,Plant_WholeOrganism,Gametocide_Injury,0.25,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,PMID:32046649_BMCPlantBiol2020,P27818,,5.79731394
+TGT_C06,Crop_WT,Brassica napus (WT Oilseed Rape),Imazethapyr,Imazethapyr,IMI,Plant_WholeOrganism,Gametocide_Injury,0.9,g/ha,Active_Susceptible,Target_Sensitive_NoDetox,PMID:32046649_BMCPlantBiol2020,P27818,,5.05639844
+TGT_C15,Crop_WT,Pisum sativum (WT Pea),HBLIG03812,Chlorsulfuron,SU,Plant_WholeOrganism,GrowthInhib,0.028,uM,Active_Susceptible,Target_Sensitive_NoDetox,ChEMBL_Pea_28nM,A0A9D5AE94,,5.43251488
+TGT_C06,Crop_WT,Brassica napus (WT Oilseed Rape),HBLIG04376,Ethametsulfuron-methyl,SU,Plant_WholeOrganism,FieldSelectivity,20.0,g/ha,Tolerant_SafeCrop,Metabolic_P450_Detox_NotTargetSite,PMID:24221001|PMID:32046649,P27818,,5.496442279999999
+TGT_C02,Crop_WT,Triticum aestivum (WT Wheat),HBLIG03812,Chlorsulfuron,SU,Plant_WholeOrganism,FieldSelectivity,20.0,g/ha,Tolerant_SafeCrop,Metabolic_P450_ArylHydroxylation,HRAC_WheatChlorsulfuron_P450,A0A3B6NUA5,,5.138062799999999
+TGT_C02,Crop_WT,Triticum aestivum (WT Wheat),Tribenuron-methyl,Tribenuron-methyl,SU,Plant_WholeOrganism,FieldSelectivity,15.0,g/ha,Tolerant_SafeCrop,Metabolic_P450_Detox_NotTargetSite,HRAC_WheatTribenuron_P450,A0A3B6NUA5,,4.904698160000001
+TGT_C01,Crop_WT,Oryza sativa (WT Japonica Rice),HBLIG05531,Bensulfuron-methyl,SU,Plant_WholeOrganism,FieldSelectivity,60.0,g/ha,Tolerant_SafeCrop,Metabolic_CYP81A_ODemethylation,PMID:24760819_RiceCYP81A,Q6K2E8,,4.55243792
+TGT_C01,Crop_WT,Oryza sativa (WT Japonica Rice),penoxsulam,Penoxsulam,TP,Plant_WholeOrganism,FieldSelectivity,30.0,g/ha,Tolerant_SafeCrop,Metabolic_CYP81A_ODemethylation,PMID:24760819|PMID:29440497,Q6K2E8,,6.17531794
+TGT_C01,Crop_WT,Oryza sativa (WT Japonica Rice),HBLIG02040,Bispyribac-sodium,PTB,Plant_WholeOrganism,FieldSelectivity,30.0,g/ha,Tolerant_SafeCrop,Metabolic_P450_Detox_NotTargetSite,HRAC_JaponicaBispyribac,Q6K2E8,,6.54084458
+TGT_C04,Crop_WT,Zea mays (WT Maize),HBLIG02317,Nicosulfuron,SU,Plant_WholeOrganism,FieldSelectivity,50.0,g/ha,Tolerant_SafeCrop,Metabolic_NSF1_CYP81A9_Detox,HRAC_MaizeNicosulfuron_CYP81A9,Q41768,,5.8570822
+TGT_C05,Crop_WT,Glycine max (WT Soybean),HBLIG07918,Chlorimuron-ethyl,SU,Plant_WholeOrganism,FieldSelectivity,12.0,g/ha,Tolerant_SafeCrop,Metabolic_GST_EsterDeesterification,HRAC_SoybeanChlorimuron_GST,I1KC25,,6.577191600000001
+TGT_C05,Crop_WT,Glycine max (WT Soybean),HBLIG02474,Flumetsulam,TP,Plant_WholeOrganism,FieldSelectivity,60.0,g/ha,Tolerant_SafeCrop,Metabolic_P450_Hydroxylation,HRAC_SoybeanFlumetsulam_P450,I1KC25,,5.7186483
+TGT_C11,Crop_WT,Gossypium hirsutum (WT Cotton),HBLIG06146,Pyrithiobac-sodium,PTB,Plant_WholeOrganism,FieldSelectivity,70.0,g/ha,Tolerant_SafeCrop,Metabolic_P450_Detox_NotTargetSite,HRAC_CottonPyrithiobac,Q42768,,4.86916478
+TGT_WR1,Weed_Res,Raphanus raphanistrum A122Y,Imazamox,Imazamox,IMI,Plant_WholeOrganism,WholePlant_RF,100.0,>x_Survived,Resistant_Survived,Target_Site_Mutation_A122Y,ChEMBL_WARR30_A122Y,A0A6J0MG41,A122Y,3.59623688
+TGT_CR1,Crop_Res,Triticum aestivum S653N (Clearfield),Imazamox,Imazamox,IMI,Plant_WholeOrganism,FieldSelectivity,40.0,g/ha,Resistant_SafeCrop,Target_Site_Mutation_S653N,DOI:10.1038/s41598-017-13874-3,A0A3B6NUA5,S653N,4.9607315
+TGT_CR1,Crop_Res,Triticum aestivum S653N (Clearfield),HBLIG03504,Flucarbazone-sodium,SCT,Plant_WholeOrganism,FieldInjury,30.0,g/ha,Active_Susceptible,Target_Sensitive_S653N_CrossSusc,DOI:10.1038/s41598-017-13874-3,A0A3B6NUA5,S653N,6.224513679999999
+TGT_CR4,Crop_Res,Glycine max P180S [At P197S] (CRISPR),HBLIG03812,Chlorsulfuron,SU,Plant_WholeOrganism,GreenhouseSpray,30.0,g/ha,Resistant_SafeCrop,Target_Site_Mutation_P197S,PPT_Slide19_JAFC2022,I1KC25,P197S,3.89057964
+TGT_CR5,Crop_Res,Arabidopsis P197F+G654D+G655S (T3),HBLIG03812,Chlorsulfuron,SU,Plant_WholeOrganism,SeedlingScreen,3.0,ug/L,Resistant_Survived,Target_Site_TripleEdit,PPT_Slide18_JAFC2022,P17597,P197F+G654D+G655S,3.71680406
+TGT_CR5,Crop_Res,Arabidopsis P197F+G654D+G655S (T3),HBLIG01788,Imazapyr,IMI,Plant_WholeOrganism,SeedlingScreen,15.0,ug/L,Resistant_Survived,Target_Site_TripleEdit,PPT_Slide18_JAFC2022,P17597,P197F+G654D+G655S,3.68003942

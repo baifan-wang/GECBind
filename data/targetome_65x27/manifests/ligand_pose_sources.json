@@ -1,0 +1,191 @@
+[
+  {
+    "herbicide_id": "HBLIG03812",
+    "name_en": "Chlorsulfuron",
+    "pose_source": "CleanV3_AtWT_Exact",
+    "n_atoms": 34,
+    "qsum": -0.999
+  },
+  {
+    "herbicide_id": "HBLIG07918",
+    "name_en": "Chlorimuron-ethyl",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 41,
+    "qsum": -1.002
+  },
+  {
+    "herbicide_id": "HBLIG00283",
+    "name_en": "Metsulfuron-methyl",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 40,
+    "qsum": -1.002
+  },
+  {
+    "herbicide_id": "HBLIG00293",
+    "name_en": "Sulfometuron-methyl",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 40,
+    "qsum": -1.001
+  },
+  {
+    "herbicide_id": "HBLIG05531",
+    "name_en": "Bensulfuron-methyl",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 45,
+    "qsum": -1.0
+  },
+  {
+    "herbicide_id": "HBLIG02317",
+    "name_en": "Nicosulfuron",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 45,
+    "qsum": -0.998
+  },
+  {
+    "herbicide_id": "HBLIG04376",
+    "name_en": "Ethametsulfuron-methyl",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 45,
+    "qsum": -1.004
+  },
+  {
+    "herbicide_id": "HBLIG01544",
+    "name_en": "Ethoxysulfuron",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 44,
+    "qsum": -1.001
+  },
+  {
+    "herbicide_id": "HBLIG00739",
+    "name_en": "Cinosulfuron",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 46,
+    "qsum": -1.001
+  },
+  {
+    "herbicide_id": "HBLIG01897",
+    "name_en": "Sulfosulfuron",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 48,
+    "qsum": -1.001
+  },
+  {
+    "herbicide_id": "HBLIG02117",
+    "name_en": "Amidosulfuron",
+    "pose_source": "CleanV3_AtWT_Exact",
+    "n_atoms": 37,
+    "qsum": -0.999
+  },
+  {
+    "herbicide_id": "HBLIG02474",
+    "name_en": "Flumetsulam",
+    "pose_source": "CleanV3_AtWT_Exact",
+    "n_atoms": 31,
+    "qsum": 0.001
+  },
+  {
+    "herbicide_id": "HBLIG03500",
+    "name_en": "Florasulam",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 32,
+    "qsum": 0.003
+  },
+  {
+    "herbicide_id": "penoxsulam",
+    "name_en": "Penoxsulam",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 46,
+    "qsum": 0.0
+  },
+  {
+    "herbicide_id": "HBLIG02040",
+    "name_en": "Bispyribac-sodium",
+    "pose_source": "CleanV3_AtWT_Exact",
+    "n_atoms": 48,
+    "qsum": -1.001
+  },
+  {
+    "herbicide_id": "HBLIG06146",
+    "name_en": "Pyrithiobac-sodium",
+    "pose_source": "CleanV3_EcIIWT_Exact",
+    "n_atoms": 31,
+    "qsum": -1.001
+  },
+  {
+    "herbicide_id": "HBLIG02232",
+    "name_en": "Propoxycarbazone-sodium",
+    "pose_source": "CleanV3_AtWT_Exact",
+    "n_atoms": 44,
+    "qsum": -1.0
+  },
+  {
+    "herbicide_id": "HBLIG03504",
+    "name_en": "Flucarbazone-sodium",
+    "pose_source": "CleanV3_AtWT_Exact",
+    "n_atoms": 36,
+    "qsum": -0.999
+  },
+  {
+    "herbicide_id": "HBLIG01788",
+    "name_en": "Imazapyr",
+    "pose_source": "CleanV3_AtWT_Exact",
+    "n_atoms": 34,
+    "qsum": 0.0
+  },
+  {
+    "herbicide_id": "HBLIG03641",
+    "name_en": "Imazaquin",
+    "pose_source": "CleanV3_AtWT_Exact",
+    "n_atoms": 40,
+    "qsum": -0.002
+  },
+  {
+    "herbicide_id": "Tribenuron-methyl",
+    "name_en": "Tribenuron-methyl",
+    "pose_source": "Stage4_AtWT_MCS_AM1BCC",
+    "n_atoms": 43,
+    "qsum": -1.001
+  },
+  {
+    "herbicide_id": "Pyrazosulfuron-ethyl",
+    "name_en": "Pyrazosulfuron-ethyl",
+    "pose_source": "Stage4_AtWT_MCS_AM1BCC",
+    "n_atoms": 45,
+    "qsum": -1.0
+  },
+  {
+    "herbicide_id": "Sulfometuron",
+    "name_en": "Sulfometuron-acid",
+    "pose_source": "Stage4_AtWT_MCS_AM1BCC",
+    "n_atoms": 36,
+    "qsum": -2.0
+  },
+  {
+    "herbicide_id": "Metosulam",
+    "name_en": "Metosulam",
+    "pose_source": "Stage4_AtWT_MCS_AM1BCC",
+    "n_atoms": 39,
+    "qsum": -0.002
+  },
+  {
+    "herbicide_id": "Imazethapyr",
+    "name_en": "Imazethapyr",
+    "pose_source": "Stage4_AtWT_MCS_AM1BCC",
+    "n_atoms": 40,
+    "qsum": -0.0
+  },
+  {
+    "herbicide_id": "Imazamox",
+    "name_en": "Imazamox",
+    "pose_source": "Stage4_AtWT_MCS_AM1BCC",
+    "n_atoms": 41,
+    "qsum": -0.0
+  },
+  {
+    "herbicide_id": "Imazapic",
+    "name_en": "Imazapic",
+    "pose_source": "Stage4_AtWT_MCS_AM1BCC",
+    "n_atoms": 37,
+    "qsum": 0.003
+  }
+]

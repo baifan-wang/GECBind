@@ -1,0 +1,62 @@
+{
+  "version": "BindingNetv2-IC50_no_collected_overlap_v1",
+  "generated_at": "2026-08-04",
+  "removal_basis": "Exact overlap by ChEMBL target ID, ChEMBL molecule ID, endpoint, and pActivity rounded to two decimals",
+  "source_total_rows": 467431,
+  "removed_total_rows": 2344,
+  "retained_total_rows": 465087,
+  "retained_ic50_rows": 432517,
+  "retained_ec50_rows": 32570,
+  "retained_unique_uniprots": 1496,
+  "retained_unique_ligands": 349384,
+  "retained_cross_split_target_ligand_pairs": 0,
+  "removed_by_split": {
+    "train": 1884,
+    "val": 231,
+    "test": 229
+  },
+  "removed_by_uniprot": {
+    "O00763": 2280,
+    "P17597": 21,
+    "P0A6D3": 19,
+    "P93836": 18,
+    "P32755": 5,
+    "P07342": 1
+  },
+  "split_files": [
+    {
+      "split": "train",
+      "source_file": "data/BindingNetv2-IC50_train_pocket_seq.csv",
+      "output_file": "data/BindingNetv2-IC50_no_collected_overlap_v1/BindingNetv2-IC50_train_pocket_seq.csv",
+      "source_rows": 375999,
+      "removed_rows": 1884,
+      "retained_rows": 374115,
+      "source_sha256": "3ec5bd907a31f5b7bc333b2820de1f7a6d0e891cff245048745454b90e9cca5d",
+      "output_sha256": "37a9c8a6932ffd4acc013c10590227e209353f158d57ca99c9e30f6b805915d1"
+    },
+    {
+      "split": "val",
+      "source_file": "data/BindingNetv2-IC50_val_pocket_seq.csv",
+      "output_file": "data/BindingNetv2-IC50_no_collected_overlap_v1/BindingNetv2-IC50_val_pocket_seq.csv",
+      "source_rows": 45731,
+      "removed_rows": 231,
+      "retained_rows": 45500,
+      "source_sha256": "27985773ea9fdac39dc835a3e1151d8fa2f7bc6d071b637e9cf4561a7bd2235e",
+      "output_sha256": "1145b94e1ce11c72dc98a267e207758f622ab46eb3c6fbb93274ef7a00fdc701"
+    },
+    {
+      "split": "test",
+      "source_file": "data/BindingNetv2-IC50_test_pocket_seq.csv",
+      "output_file": "data/BindingNetv2-IC50_no_collected_overlap_v1/BindingNetv2-IC50_test_pocket_seq.csv",
+      "source_rows": 45701,
+      "removed_rows": 229,
+      "retained_rows": 45472,
+      "source_sha256": "13e87ed9294cecb14548ecec305e73f67e12e9cffb1cc475aa7a07aaf1257750",
+      "output_sha256": "38602498705118ef2425fbeb2206ff64357a9dd4ae8991c11028b8240c827932"
+    }
+  ],
+  "shared_caches": {
+    "mol_dict": "data/mol_dict",
+    "ic50_graph_dict": "data/ic50_graph_dict"
+  }
+}

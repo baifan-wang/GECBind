@@ -4,7 +4,8 @@ Official frozen code, curated datasets, precomputed embeddings, trained model we
 
 > **GECBind: Graph–ESM–ChemBERTa Fusion with Docking-Score Pretraining and Censored Regression for *In Vitro* Herbicide Target-Site Inhibition and Mutational Resistance Prediction**  
 > Baifan Wang, Congwei Niu, and Zhen Xi\*  
-> *State Key Laboratory of Elemento-Organic Chemistry and Department of Chemical Biology, National Pesticide Engineering Research Center (Tianjin), College of Chemistry, Nankai University, Tianjin 300071, China*
+> *State Key Laboratory of Elemento-Organic Chemistry and Department of Chemical Biology, National Pesticide Engineering Research Center (Tianjin), Nankai University, No. 94 Weijin Road, Tianjin, 300071, China*  
+> *Corresponding author: Prof. Zhen Xi (E-mail: zhenxi@nankai.edu.cn; Tel: +86 022-23504782; Fax: +86 022-23504782)*
 
 ---
 
@@ -33,10 +34,15 @@ GECBind/
 ├── precompute_lm_embeddings.py    # Offline ESM-2 650M & ChemBERTa-2 100M embedding cache generator
 ├── lm_embedding_common.py         # Deterministic hashing and sharding utilities for LM caches
 ├── utils.py                       # Reproducibility, seed control, and evaluation helpers
-├── scripts/                       # Dataset prep, 5-seed AHAS & 8-family pIC50 training/evaluation scripts
+├── scripts/                       # Dataset prep, 5-seed AHAS, cross-species blind, 65x27 atlas & pIC50 scripts
 │   └── ic50/                      # Multi-target 8-family pIC50 Track A & Track B scripts
-├── reproducibility/               # Paper metric audit, baseline scripts, figure generators, summary tables
-├── data/                          # Compact manifests, external AHAS panels, and curation audit summaries
+├── reproducibility/               # Paper metric audit, baseline scripts, Figures 1–8 generators, summary tables
+├── data/                          # Compact manifests, external/blind panels, 65x27 matrices & pretraining audits
+│   ├── ahas/                      # AHAS manifests and external Arabidopsis validation panel (exp2_85)
+│   ├── cross_species_blind/       # Zero-species-overlap blind validation benchmarks & 5-seed summary tables
+│   ├── targetome_65x27/           # 65-target x 27-herbicide manifests, validation sets & predicted pKi/ΔpKi/SD matrices
+│   ├── ic50/                      # Eight-family pIC50 split summaries and pocket-alignment audits
+│   └── audits/pretraining/        # BindingNet v2 pocket-QC stats & cross-corpus overlap-removal manifests/CSVs
 ├── tests/                         # Unit tests covering fusion, censored loss, graph schema, and training
 ├── requirements.txt               # Python package dependencies
 ├── SHA256SUMS.txt                 # Cryptographic checksums for frozen source files and Release v1.0.0 archives
@@ -67,11 +73,11 @@ pytest tests/
 
 ## 4. Downloading Frozen Data, Embeddings, Checkpoints, and Predictions (Release `v1.0.0`)
 
-Large binary assets are packaged into ten archives attached to **GitHub Release `v1.0.0`** to keep `git clone` lightweight. Download and unpack them directly in the repository root:
+Large binary assets are packaged into eleven archives attached to **GitHub Release `v1.0.0`** to keep `git clone` lightweight. Download and unpack them directly in the repository root:
 
 | Archive | Contents | Unpacks To |
 |---|---|---|
-| `GECBind_pretrained_checkpoints_v1.0.0.tar.gz` | AutoDock Vina docking (`docking_pretrain_full`, `docking_pg_pretrain_full`), BindingNet v2 $K_d/K_i$ & $\text{IC}_{50}$, and combined-recipe `Docking → Kd/Ki` checkpoints | `checkpoints/`, `runs/bindingnet_kdki_docking_v2/` |
+| `GECBind_pretrained_checkpoints_v1.0.0.tar.gz` | AutoDock Vina docking (`docking_pretrain_full`, `docking_pg_pretrain_full`; $\le 500$ ligands/receptor), BindingNet v2 $K_d/K_i$ ($193,024$ rows) & $\text{IC}_{50}$ ($465,087$ rows), and `Docking → Kd/Ki` checkpoints | `checkpoints/`, `runs/bindingnet_kdki_docking_v2/` |
 | `GECBind_ahas_exp2_85_docking_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for primary **Docking + 70D (`m=0.0`)** and **Docking + 66D (`m=0.5`)** on `splits_exp2_85` | `runs/p2f_docking_p1{a,b}_*` |
 | `GECBind_ahas_exp2_85_dockpg_scratch_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for `Docking_pg + 66D` and **From-Scratch GECBind (70D, `m=0.0`)** on `splits_exp2_85` | `runs/p2f_docking_pg_*`, `runs/p2s_scratch_*` |
 | `GECBind_ahas_exp2_85_kikd_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for `BindingNet Kd/Ki` initialization (`66D` & `70D`) on `splits_exp2_85` | `runs/p2e_*` |
@@ -80,7 +86,8 @@ Large binary assets are packaged into ten archives attached to **GitHub Release 
 | `GECBind_ahas_twostage_p2g_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for two-stage `Docking → Kd/Ki → AHAS` transfer | `runs/p2g_*` |
 | `GECBind_ic50_checkpoints_v1.0.0.tar.gz` | 5-seed `best_val.pth` weights for Track B (`B0–B3` + `Docking B1`) and Track A across eight herbicide target families | `runs/ic50_track_*` |
 | `GECBind_datasets_and_embeddings_v1.0.0.tar.gz` | Curated AHAS (`splits_cleaned`, `splits_exp2_85`, `ind35`, `exp2_85`, docked 3D poses, receptors, `pose_graph_dict*.pkl`, `embedding_cache/`) and eight-family `ic50_10328` splits, reference pocket graphs, and LM caches | `assets/ahas_2448/`, `assets/ic50_10328/` |
-| `GECBind_paper_predictions_v1.0.0.tar.gz` | Row-level validation, test, and external prediction CSVs + `training_report.json` + `breakdown.json` for all paper arms and summary JSON tables | `runs/`, `manuscript/tables/` |
+| `GECBind_paper_predictions_v1.0.0.tar.gz` | Row-level validation, test, and external prediction CSVs + `training_report.json` + `breakdown.json` for all internal/external paper arms and summary JSON tables | `runs/`, `manuscript/tables/` |
+| `GECBind_cross_species_and_targetome_v1.0.0.tar.gz` | Cross-kingdom zero-species-overlap AHAS blind benchmark & 65-target × 27-herbicide targetome structures, 3D pocket graph dicts, LM embedding caches, and frozen 5-seed predictions | `assets/cross_species_blind/`, `assets/targetome_65x27/`, `runs/cross_species_blind/`, `runs/targetome_65x27_atlas/` |
 
 ```bash
 # Example using GitHub CLI (after gh auth login)
@@ -138,9 +145,18 @@ python scripts/ic50/prepare_track_b_caches.py
 python scripts/ic50/run_ic50_track_b.py
 ```
 
-#### C. Reproducing All Tables, Baselines, and Figures from Released Predictions
+#### C. Zero-Species-Overlap Cross-Kingdom AHAS Blind Validation & 65 × 27 Targetome Atlas
 
-After unpacking `GECBind_paper_predictions_v1.0.0.tar.gz` and `GECBind_datasets_and_embeddings_v1.0.0.tar.gz`:
+Machine-readable CSV matrices (`gecbind_targetome_65x27_pKi.csv`, `gecbind_targetome_65x27_delta_vs_AtWT.csv`, `gecbind_targetome_65x27_sd.csv`, and `gecbind_targetome_65x27_pKi_scratch.csv`) and blind-validation summary tables are tracked directly under `data/targetome_65x27/matrices/` and `data/cross_species_blind/`. After unpacking `GECBind_cross_species_and_targetome_v1.0.0.tar.gz` and the checkpoint archives, full zero-retraining inference can be reproduced via:
+
+```bash
+python scripts/run_cross_species_blind_eval.py
+python scripts/run_targetome_65x27_atlas.py
+```
+
+#### D. Reproducing All Tables, Baselines, and Figures from Released Predictions
+
+After unpacking the Release `v1.0.0` prediction and dataset archives:
 
 ```bash
 # Recompute exact vs. censored metrics, ΔpKi shifts, paired t-tests, and 10,000-replicate block bootstrap
@@ -149,19 +165,23 @@ python reproducibility/recompute_review_metrics.py
 # Re-run 5-seed non-pretrained tabular/LM baselines (Per-Herbicide Mean, Ridge, HistGBDT)
 python reproducibility/run_tabular_baselines_5seed.py
 
-# Regenerate all publication figures (Figures 1–6)
+# Regenerate all publication figures (Figures 1–8)
 python reproducibility/generate_fig_curation.py
 python reproducibility/generate_all_figures.py
+python reproducibility/generate_v4_figures.py
+python reproducibility/generate_fig6_targetome_v4.py
 ```
 
 ---
 
 ## 6. Key Benchmark Results Summary
 
-| Benchmark & Evaluation Split | Primary Model | Primary Exact Metric (5-Seed Mean ± SD) | Comparator |
+| Benchmark & Evaluation Split | Primary Model | Primary Exact / Blind Metric (5-Seed Mean ± SD) | Comparator |
 |---|---|---|---|
 | Internal AHAS $pK_i$ (`splits_cleaned`, $n=2,415$) | GECBind (70D, $m=0.0$) | **RMSE = 0.9434 ± 0.0417** ($R^2 = 0.4587$) | Unremediated baseline: 1.2673 ($R^2 = 0.0271$, $p = 5.71 \times 10^{-4}$) |
 | External *A. thaliana* AHAS (`exp2_85`, Exact-82) | GECBind (Docking + 70D) | **RMSE = 0.8218 ± 0.0773** ($r = 0.7711$, $\Delta pK_i$ RMSE = **1.0298**) | BindingNet $K_d/K_i$ init: 1.1683 ($p = 7.42 \times 10^{-4}$); Scratch: 0.9615 ($p = 0.0136$) |
+| Unseen-Species AHAS Blind (`n=21` Mut–WT; `n=21` *in vivo* plant) | Frozen GECBind (Docking + 70D) | **Enzymatic AUROC = 0.80 ± 0.05** (ens. **0.83**, **90.0%** dir.); **Plant *in vivo* AUROC = 0.86 ± 0.07** (ens. **0.91**) | BindingNet $K_d/K_i$ init: 0.70 ± 0.05 (ens. 0.74, $p = 0.049$); Plant *in vivo* ens. 0.76 |
+| Cross-Kingdom AHAS Targetome Atlas ($65 \times 27 = 1,755$) | Frozen GECBind (Docking + 70D, 5-seed ens.) | WT crops **5.41 ± 0.68** vs. WT weeds **5.38 ± 0.68**; Res. weeds **4.34 ± 0.90**; Fungi **5.63 ± 0.63**; Bacteria **3.62 ± 0.93** | Unified 5-family profiling without per-chemotype refitting |
 | Eight-Family Herbicide $p\text{IC}_{50}$ (`ic50_10328`, Track B) | GECBind (Docking B1, 1280D) | **Micro RMSE = 0.5182 ± 0.0150** ($R^2 = 0.7699$) | Legacy B0: 0.6189; BN-IC50 B1: 0.5392 ($p = 1.49 \times 10^{-3}$) |
 
 ---

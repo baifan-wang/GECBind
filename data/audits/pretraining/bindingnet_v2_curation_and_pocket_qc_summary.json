@@ -1,0 +1,175 @@
+{
+  "upstream_source": {
+    "index_file": "Index_for_BindingNetv1_and_BindingNetv2.csv",
+    "total_v1_plus_v2_rows": 759612,
+    "bindingnet_v1_excluded_rows": 69816,
+    "bindingnet_v2_retained_rows": 689796,
+    "bindingnet_v2_unique_targets": 1794,
+    "shafts_hybridscore_tiers": {
+      "high_ge_1.2": 232026,
+      "moderate_1.0_to_1.2": 164922,
+      "low_lt_1.0": 292848
+    }
+  },
+  "pocket_graph_quality_control": {
+    "outer_pocket_heavy_atom_cutoff_angstrom": 8.0,
+    "peptide_bond_ca_cutoff_angstrom": 4.5,
+    "spatial_edge_ca_cutoff_angstrom": 10.0,
+    "first_shell_contact_cutoff_angstrom": 5.0,
+    "retained_first_shell_ca_node_range": [
+      12,
+      34
+    ],
+    "excluded_out_of_range_or_missing_graphs_v2": 29155,
+    "per_target_sample_cap": null
+  },
+  "corpora": {
+    "BindingNetv2_Kd_Ki": {
+      "raw_endpoint_rows": 199625,
+      "raw_unique_targets": 1323,
+      "stratified_split_seed": 42,
+      "stratified_split_before_qc": {
+        "train": 160493,
+        "val": 19566,
+        "test": 19566
+      },
+      "pocket_qc_removed_rows": {
+        "total": 6415,
+        "train": 5139,
+        "val": 647,
+        "test": 629
+      },
+      "pocket_qc_retained_rows": {
+        "total": 193210,
+        "train": 155354,
+        "val": 18919,
+        "test": 18937
+      },
+      "chembl_overlap_removed_rows": {
+        "total": 186,
+        "train": 145,
+        "val": 21,
+        "test": 20
+      },
+      "final_pretrain_rows": {
+        "total": 193024,
+        "train": 155209,
+        "val": 18898,
+        "test": 18917
+      },
+      "final_endpoints": {
+        "Ki": 171410,
+        "Kd": 21614
+      },
+      "final_unique_uniprots": 1285,
+      "final_unique_chembl_ligands": 111786,
+      "final_unique_canonical_smiles": 110212,
+      "affinity_mean": 6.8358,
+      "affinity_sd": 1.4453,
+      "per_target_distribution": {
+        "capped": false,
+        "min": 1,
+        "median": 21.0,
+        "mean": 150.2,
+        "p90": 359.0,
+        "p99": 2394.7,
+        "max": 6874,
+        "n_targets_gt_200": 211,
+        "n_targets_gt_500": 82,
+        "top_10pct_targets_row_share_pct": 70.7,
+        "top5_targets": {
+          "CHEMBL205": 6874,
+          "CHEMBL261": 6029,
+          "CHEMBL3594": 4827,
+          "CHEMBL251": 4813,
+          "CHEMBL234": 4686
+        }
+      }
+    },
+    "BindingNetv2_IC50_EC50": {
+      "raw_endpoint_rows": 490171,
+      "raw_unique_targets": 1544,
+      "stratified_split_seed": 42,
+      "stratified_split_before_qc": {
+        "train": 394311,
+        "val": 47930,
+        "test": 47930
+      },
+      "pocket_qc_removed_rows": {
+        "total": 22740,
+        "train": 18312,
+        "val": 2199,
+        "test": 2229
+      },
+      "pocket_qc_retained_rows": {
+        "total": 467431,
+        "train": 375999,
+        "val": 45731,
+        "test": 45701
+      },
+      "chembl_overlap_removed_rows": {
+        "total": 2344,
+        "train": 1884,
+        "val": 231,
+        "test": 229
+      },
+      "final_pretrain_rows": {
+        "total": 465087,
+        "train": 374115,
+        "val": 45500,
+        "test": 45472
+      },
+      "final_endpoints": {
+        "IC50": 432517,
+        "EC50": 32570
+      },
+      "final_unique_uniprots": 1496,
+      "final_unique_chembl_ligands": 349384,
+      "affinity_mean": 6.5875,
+      "affinity_sd": 1.3903,
+      "residual_non_chembl_seq_smiles_overlap_pairs_audited": 16,
+      "per_target_distribution": {
+        "capped": false,
+        "min": 1,
+        "median": 50.0,
+        "mean": 310.9,
+        "p90": 803.0,
+        "p99": 3540.2,
+        "max": 8098,
+        "n_targets_gt_200": 415,
+        "n_targets_gt_500": 233,
+        "top_10pct_targets_row_share_pct": 65.5,
+        "top5_targets": {
+          "CHEMBL279": 8098,
+          "CHEMBL203": 7172,
+          "CHEMBL4822": 5976,
+          "CHEMBL4296": 5449,
+          "CHEMBL2971": 5265
+        }
+      }
+    },
+    "AutoDock_Vina_Docking": {
+      "initial_pdbbind_refined_receptors": 1258,
+      "pocket_valid_receptors": 1159,
+      "per_receptor_ligand_cap": 500,
+      "docked_poses_before_energy_filter": 578966,
+      "receptors_at_exact_500_cap": 1051,
+      "vina_energy_cutoff_kcal_mol": -0.5,
+      "proxy_scaling": "-vina / 1.37",
+      "retained_after_energy_filter": 563284,
+      "overlap_removed_rows": {
+        "total": 912,
+        "3jrx_O00763": 500,
+        "2pq9_P0A6D3": 412
+      },
+      "final_pretrain_rows": {
+        "total": 562372,
+        "train": 449913,
+        "val": 56236,
+        "test": 56223
+      },
+      "final_receptors": 1157,
+      "final_specs_ligands": 185017
+    }
+  }
+}

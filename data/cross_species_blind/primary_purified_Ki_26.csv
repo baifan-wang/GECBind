@@ -1,0 +1,27 @@
+﻿target_id,tier,organism,herbicide_id,herbicide_en,chem_family,is_censored,pActivity_exp,n_measurements,assay_metrics,provenance,accession,extra_mutations,pred_ens
+TGT_B14,Bacteria,Mycobacterium tuberculosis,HBLIG03500,Florasulam,TP,0,7.699,1,Ki,PubMed_Abstract|PMID:40214257_ACSInfectDis2025,P9WG41,,6.13740296
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG00293,Sulfometuron-methyl,SU,0,7.2941,1,Ki,CHEMBL2311498|PMID:23237384,P07342,,5.344650400000001
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG01544,Ethoxysulfuron,SU,0,7.1938,1,Ki,CHEMBL2311498|PMID:23237384,P07342,,5.56970438
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG03812,Chlorsulfuron,SU,0,6.8962,1,Ki,CHEMBL2311498|PMID:23237384,P07342,,5.67782468
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG04376,Ethametsulfuron-methyl,SU,0,6.4609,1,Ki,CHEMBL2311498|PMID:23237384,P07342,,6.11641442
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG05531,Bensulfuron-methyl,SU,0,8.3565,1,Ki,CHEMBL2311498|PMID:23237384,P07342,,4.68214478
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG07918,Chlorimuron-ethyl,SU,0,8.4815,1,Ki,CHEMBL2311498|PMID:23237384,P07342,,7.137790440000001
+TGT_F01,Fungi,Saccharomyces cerevisiae,Pyrazosulfuron-ethyl,Pyrazosulfuron-ethyl,SU,0,7.4949,1,Ki,CHEMBL2311498|PMID:23237384,P07342,,5.74813236
+TGT_F01,Fungi,Saccharomyces cerevisiae,Tribenuron-methyl,Tribenuron-methyl,SU,0,6.3979,1,Ki,CHEMBL2311498|PMID:23237384,P07342,,5.414346119999999
+TGT_F02,Fungi,Candida albicans,HBLIG00293,Sulfometuron-methyl,SU,0,6.2007,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,5.33095672
+TGT_F02,Fungi,Candida albicans,HBLIG01544,Ethoxysulfuron,SU,0,7.1593,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,5.52406444
+TGT_F02,Fungi,Candida albicans,HBLIG02040,Bispyribac-sodium,PTB,0,5.585,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,6.19300562
+TGT_F02,Fungi,Candida albicans,HBLIG02232,Propoxycarbazone-sodium,SCT,0,6.3152,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,5.93788092
+TGT_F02,Fungi,Candida albicans,HBLIG02474,Flumetsulam,TP,0,6.1118,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,5.812942960000001
+TGT_F02,Fungi,Candida albicans,HBLIG03500,Florasulam,TP,0,7.9957,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,6.6674839200000005
+TGT_F02,Fungi,Candida albicans,HBLIG03641,Imazaquin,IMI,0,3.1451,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,5.36297806
+TGT_F02,Fungi,Candida albicans,HBLIG03812,Chlorsulfuron,SU,0,6.2441,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,5.753417139999999
+TGT_F02,Fungi,Candida albicans,HBLIG04376,Ethametsulfuron-methyl,SU,0,6.1831,1,Ki,PubChem_AID|PMID:23237384,PDB_6DEK,,6.15999618
+TGT_F02,Fungi,Candida albicans,HBLIG05531,Bensulfuron-methyl,SU,0,7.5243,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,4.70355142
+TGT_F02,Fungi,Candida albicans,HBLIG06146,Pyrithiobac-sodium,PTB,0,3.3947,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,4.68484188
+TGT_F02,Fungi,Candida albicans,HBLIG07918,Chlorimuron-ethyl,SU,0,7.6144,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,7.2027329600000005
+TGT_F02,Fungi,Candida albicans,Imazethapyr,Imazethapyr,IMI,0,2.3665,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,5.2613871
+TGT_F02,Fungi,Candida albicans,Metosulam,Metosulam,TP,0,9.0969,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,5.14220102
+TGT_F02,Fungi,Candida albicans,Pyrazosulfuron-ethyl,Pyrazosulfuron-ethyl,SU,0,6.6737,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,5.71829282
+TGT_F02,Fungi,Candida albicans,Tribenuron-methyl,Tribenuron-methyl,SU,0,5.786,1,Ki,PubChem_AID|PMID:23237384,PDB_6DEK,,5.34296046
+TGT_F02,Fungi,Candida albicans,penoxsulam,Penoxsulam,TP,0,8.6198,1,Ki,PMC8548585_Table1|PMID:30249642,PDB_6DEK,,6.227567719999999

@@ -1,0 +1,318 @@
+{
+  "matrix_shape": [
+    65,
+    27
+  ],
+  "tier_summary_70D_Docking": {
+    "Weed_WT": {
+      "n_targets": 12,
+      "mean_pKi": 5.384957314938271,
+      "sd_pKi": 0.6849291889645874,
+      "median_pKi": 5.27363741,
+      "mean_delta_vs_AtWT": -0.18830967246913577,
+      "frac_gt_6": 0.21296296296296297,
+      "frac_lt_45": 0.09259259259259259
+    },
+    "Weed_Res": {
+      "n_targets": 8,
+      "mean_pKi": 4.344856153425926,
+      "sd_pKi": 0.8961585078063357,
+      "median_pKi": 4.21906584,
+      "mean_delta_vs_AtWT": -1.2284108339814812,
+      "frac_gt_6": 0.05092592592592592,
+      "frac_lt_45": 0.6157407407407407
+    },
+    "Crop_WT": {
+      "n_targets": 16,
+      "mean_pKi": 5.4089722049999995,
+      "sd_pKi": 0.6791891783492019,
+      "median_pKi": 5.28708413,
+      "mean_delta_vs_AtWT": -0.1642947824074074,
+      "frac_gt_6": 0.2222222222222222,
+      "frac_lt_45": 0.06481481481481481
+    },
+    "Crop_Res": {
+      "n_targets": 5,
+      "mean_pKi": 4.939659490814815,
+      "sd_pKi": 0.7769707666909206,
+      "median_pKi": 4.89313248,
+      "mean_delta_vs_AtWT": -0.6336074965925925,
+      "frac_gt_6": 0.11851851851851852,
+      "frac_lt_45": 0.32592592592592595
+    },
+    "Fungi": {
+      "n_targets": 5,
+      "mean_pKi": 5.63144605525926,
+      "sd_pKi": 0.6341644070757327,
+      "median_pKi": 5.52406476,
+      "mean_delta_vs_AtWT": 0.05817906785185187,
+      "frac_gt_6": 0.32592592592592595,
+      "frac_lt_45": 0.014814814814814815
+    },
+    "Bacteria": {
+      "n_targets": 19,
+      "mean_pKi": 3.6211906209356726,
+      "sd_pKi": 0.9276136879804822,
+      "median_pKi": 3.3151043200000005,
+      "mean_delta_vs_AtWT": -1.9520763664717349,
+      "frac_gt_6": 0.011695906432748537,
+      "frac_lt_45": 0.7914230019493177
+    }
+  },
+  "family_by_tier_70D_Docking": {
+    "Weed_WT": {
+      "SU": 5.339,
+      "TP": 5.793,
+      "PTB": 5.527,
+      "SCT": 5.914,
+      "IMI": 4.917
+    },
+    "Weed_Res": {
+      "SU": 4.156,
+      "TP": 4.936,
+      "PTB": 4.798,
+      "SCT": 4.644,
+      "IMI": 4.099
+    },
+    "Crop_WT": {
+      "SU": 5.361,
+      "TP": 5.822,
+      "PTB": 5.568,
+      "SCT": 5.919,
+      "IMI": 4.947
+    },
+    "Crop_Res": {
+      "SU": 4.813,
+      "TP": 5.432,
+      "PTB": 5.215,
+      "SCT": 5.439,
+      "IMI": 4.592
+    },
+    "Fungi": {
+      "SU": 5.726,
+      "TP": 5.85,
+      "PTB": 5.355,
+      "SCT": 6.027,
+      "IMI": 5.144
+    },
+    "Bacteria": {
+      "SU": 3.541,
+      "TP": 3.905,
+      "PTB": 3.574,
+      "SCT": 3.868,
+      "IMI": 3.537
+    }
+  },
+  "highlights": {
+    "TGT_W01": {
+      "label_zh": "拟南芥 (WT)",
+      "tier": "Weed_WT",
+      "mean_27": 5.573,
+      "mean_delta_27": 0.0,
+      "Chlorsulfuron": 5.315,
+      "Chlorimuron-ethyl": 6.669,
+      "Bispyribac-sodium": 6.678,
+      "Imazapyr": 4.585
+    },
+    "TGT_W09": {
+      "label_zh": "硬直黑麦草 (WT)",
+      "tier": "Weed_WT",
+      "mean_27": 5.332,
+      "mean_delta_27": -0.242,
+      "Chlorsulfuron": 5.042,
+      "Chlorimuron-ethyl": 6.446,
+      "Bispyribac-sodium": 6.491,
+      "Imazapyr": 4.394
+    },
+    "TGT_WR1": {
+      "label_zh": "野萝卜 A122Y (抗性杂草)",
+      "tier": "Weed_Res",
+      "mean_27": 3.441,
+      "mean_delta_27": -2.132,
+      "Chlorsulfuron": 3.007,
+      "Chlorimuron-ethyl": 3.944,
+      "Bispyribac-sodium": 4.799,
+      "Imazapyr": 3.143
+    },
+    "TGT_WR2": {
+      "label_zh": "黑麦草 P197S (抗性杂草)",
+      "tier": "Weed_Res",
+      "mean_27": 3.962,
+      "mean_delta_27": -1.611,
+      "Chlorsulfuron": 3.468,
+      "Chlorimuron-ethyl": 4.735,
+      "Bispyribac-sodium": 5.566,
+      "Imazapyr": 3.294
+    },
+    "TGT_WR3": {
+      "label_zh": "黑麦草 P197L (抗性杂草)",
+      "tier": "Weed_Res",
+      "mean_27": 4.323,
+      "mean_delta_27": -1.25,
+      "Chlorsulfuron": 3.687,
+      "Chlorimuron-ethyl": 5.308,
+      "Bispyribac-sodium": 6.122,
+      "Imazapyr": 3.681
+    },
+    "TGT_WR4": {
+      "label_zh": "向日葵 P197L (抗性杂草)",
+      "tier": "Weed_Res",
+      "mean_27": 4.917,
+      "mean_delta_27": -0.657,
+      "Chlorsulfuron": 4.422,
+      "Chlorimuron-ethyl": 6.059,
+      "Bispyribac-sodium": 6.319,
+      "Imazapyr": 4.133
+    },
+    "TGT_WR6": {
+      "label_zh": "异型莎草 D376E (抗性杂草)",
+      "tier": "Weed_Res",
+      "mean_27": 3.49,
+      "mean_delta_27": -2.083,
+      "Chlorsulfuron": 3.103,
+      "Chlorimuron-ethyl": 4.008,
+      "Bispyribac-sodium": 4.862,
+      "Imazapyr": 3.166
+    },
+    "TGT_WR7": {
+      "label_zh": "水麻 W574L (广谱抗性杂草)",
+      "tier": "Weed_Res",
+      "mean_27": 4.663,
+      "mean_delta_27": -0.911,
+      "Chlorsulfuron": 4.049,
+      "Chlorimuron-ethyl": 5.756,
+      "Bispyribac-sodium": 6.545,
+      "Imazapyr": 3.807
+    },
+    "TGT_C01": {
+      "label_zh": "水稻/粳稻 (OsALS1 WT)",
+      "tier": "Crop_WT",
+      "mean_27": 5.406,
+      "mean_delta_27": -0.167,
+      "Chlorsulfuron": 5.138,
+      "Chlorimuron-ethyl": 6.518,
+      "Bispyribac-sodium": 6.541,
+      "Imazapyr": 4.456
+    },
+    "TGT_C02": {
+      "label_zh": "小麦 (TaALS WT)",
+      "tier": "Crop_WT",
+      "mean_27": 5.398,
+      "mean_delta_27": -0.175,
+      "Chlorsulfuron": 5.138,
+      "Chlorimuron-ethyl": 6.513,
+      "Bispyribac-sodium": 6.519,
+      "Imazapyr": 4.446
+    },
+    "TGT_CR1": {
+      "label_zh": "小麦 S653N (Clearfield 抗IMI品系)",
+      "tier": "Crop_Res",
+      "mean_27": 5.375,
+      "mean_delta_27": -0.199,
+      "Chlorsulfuron": 5.178,
+      "Chlorimuron-ethyl": 6.49,
+      "Bispyribac-sodium": 6.299,
+      "Imazapyr": 4.372
+    },
+    "TGT_CR3": {
+      "label_zh": "水稻 W574L+S653I (双突变品系)",
+      "tier": "Crop_Res",
+      "mean_27": 4.744,
+      "mean_delta_27": -0.829,
+      "Chlorsulfuron": 4.154,
+      "Chlorimuron-ethyl": 5.797,
+      "Bispyribac-sodium": 6.529,
+      "Imazapyr": 3.893
+    },
+    "TGT_CR5": {
+      "label_zh": "拟南芥 P197F+G654D+G655S (三点编辑)",
+      "tier": "Crop_Res",
+      "mean_27": 4.267,
+      "mean_delta_27": -1.306,
+      "Chlorsulfuron": 3.717,
+      "Chlorimuron-ethyl": 5.168,
+      "Bispyribac-sodium": 5.292,
+      "Imazapyr": 3.68
+    },
+    "TGT_F01": {
+      "label_zh": "酿酒酵母 (ScAHAS Ilv2)",
+      "tier": "Fungi",
+      "mean_27": 5.734,
+      "mean_delta_27": 0.161,
+      "Chlorsulfuron": 5.678,
+      "Chlorimuron-ethyl": 7.138,
+      "Bispyribac-sodium": 6.278,
+      "Imazapyr": 4.748
+    },
+    "TGT_F02": {
+      "label_zh": "白色念珠菌 (CaAHAS Ilv2)",
+      "tier": "Fungi",
+      "mean_27": 5.732,
+      "mean_delta_27": 0.159,
+      "Chlorsulfuron": 5.753,
+      "Chlorimuron-ethyl": 7.203,
+      "Bispyribac-sodium": 6.193,
+      "Imazapyr": 4.723
+    },
+    "TGT_B01": {
+      "label_zh": "大肠杆菌 AHAS II (IlvG)",
+      "tier": "Bacteria",
+      "mean_27": 4.728,
+      "mean_delta_27": -0.845,
+      "Chlorsulfuron": 4.743,
+      "Chlorimuron-ethyl": 6.078,
+      "Bispyribac-sodium": 4.547,
+      "Imazapyr": 3.903
+    },
+    "TGT_B02": {
+      "label_zh": "大肠杆菌 AHAS I (IlvB)",
+      "tier": "Bacteria",
+      "mean_27": 3.066,
+      "mean_delta_27": -2.507,
+      "Chlorsulfuron": 2.921,
+      "Chlorimuron-ethyl": 3.379,
+      "Bispyribac-sodium": 3.368,
+      "Imazapyr": 2.912
+    },
+    "TGT_B03": {
+      "label_zh": "大肠杆菌 AHAS III (IlvI)",
+      "tier": "Bacteria",
+      "mean_27": 4.173,
+      "mean_delta_27": -1.4,
+      "Chlorsulfuron": 3.794,
+      "Chlorimuron-ethyl": 5.117,
+      "Bispyribac-sodium": 4.743,
+      "Imazapyr": 3.514
+    },
+    "TGT_B12": {
+      "label_zh": "乳酸乳球菌 (IlvB)",
+      "tier": "Bacteria",
+      "mean_27": 3.257,
+      "mean_delta_27": -2.316,
+      "Chlorsulfuron": 3.186,
+      "Chlorimuron-ethyl": 3.661,
+      "Bispyribac-sodium": 3.437,
+      "Imazapyr": 3.028
+    },
+    "TGT_B15": {
+      "label_zh": "牛分枝杆菌1 (IlvB1)",
+      "tier": "Bacteria",
+      "mean_27": 5.068,
+      "mean_delta_27": -0.505,
+      "Chlorsulfuron": 5.209,
+      "Chlorimuron-ethyl": 6.288,
+      "Bispyribac-sodium": 5.423,
+      "Imazapyr": 4.155
+    },
+    "TGT_B16": {
+      "label_zh": "麻风分枝杆菌 (IlvB)",
+      "tier": "Bacteria",
+      "mean_27": 4.992,
+      "mean_delta_27": -0.581,
+      "Chlorsulfuron": 5.12,
+      "Chlorimuron-ethyl": 6.219,
+      "Bispyribac-sodium": 5.602,
+      "Imazapyr": 4.076
+    }
+  }
+}

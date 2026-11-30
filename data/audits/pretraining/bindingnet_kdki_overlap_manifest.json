@@ -1,0 +1,68 @@
+{
+  "version": "BindingNetv2-Kd-Ki_no_collected_overlap_v1",
+  "generated_at": "2026-08-04",
+  "removal_basis": "Exact overlap by ChEMBL target ID, ChEMBL molecule ID, endpoint, and pActivity rounded to two decimals",
+  "source_total_rows": 193210,
+  "removed_total_rows": 186,
+  "retained_total_rows": 193024,
+  "retained_ki_rows": 171410,
+  "retained_kd_rows": 21614,
+  "remaining_exact_overlaps": 0,
+  "removed_by_split": {
+    "train": 145,
+    "val": 21,
+    "test": 20
+  },
+  "removed_by_uniprot": {
+    "P50336": 94,
+    "P0A6D3": 30,
+    "P32397": 25,
+    "P17597": 16,
+    "P93836": 13,
+    "P07342": 8
+  },
+  "matched_collected_records": 276,
+  "matched_collected_measurement_groups": 252,
+  "maximum_pactivity_difference": 0.0049968485463454115,
+  "structure_representation_counts": {
+    "exact_full_inchikey": 101,
+    "same_connectivity_different_stereo_or_inchi_layer": 70,
+    "same_chembl_id_different_charge_salt_or_tautomer_representation": 15
+  },
+  "split_files": [
+    {
+      "split": "train",
+      "source_file": "data/BindingNetv2-Kd-Ki_train_pocket_seq.csv",
+      "output_file": "data/BindingNetv2-Kd-Ki_no_collected_overlap_v1/BindingNetv2-Kd-Ki_train_pocket_seq.csv",
+      "source_rows": 155354,
+      "removed_rows": 145,
+      "retained_rows": 155209,
+      "source_sha256": "af0b18fa72943453462beba8a6ced4ad89d9591618437436d72d79f52036a363",
+      "output_sha256": "1191f60c47920ddf66c637d123c5d814af3a95cb3b93c85c2095ce6d3e283c92"
+    },
+    {
+      "split": "val",
+      "source_file": "data/BindingNetv2-Kd-Ki_val_pocket_seq.csv",
+      "output_file": "data/BindingNetv2-Kd-Ki_no_collected_overlap_v1/BindingNetv2-Kd-Ki_val_pocket_seq.csv",
+      "source_rows": 18919,
+      "removed_rows": 21,
+      "retained_rows": 18898,
+      "source_sha256": "23304fed73174f1d5cdf926058d8b3c16d765eca74396aef3434a3c52a2fd99e",
+      "output_sha256": "140cdea30a5f8902e0a7e94444e7ffeeb1e5cab20d77a7963afb4a3bffaa4d17"
+    },
+    {
+      "split": "test",
+      "source_file": "data/BindingNetv2-Kd-Ki_test_pocket_seq.csv",
+      "output_file": "data/BindingNetv2-Kd-Ki_no_collected_overlap_v1/BindingNetv2-Kd-Ki_test_pocket_seq.csv",
+      "source_rows": 18937,
+      "removed_rows": 20,
+      "retained_rows": 18917,
+      "source_sha256": "f265d6826bb0d4e42b379826f50af99aeacbde7d331862edc84c058aa254f7b1",
+      "output_sha256": "74ec721d0b83725bad51ae56ec7fee0aef77abd1e3444df37849dc24f827473f"
+    }
+  ],
+  "shared_caches": {
+    "mol_dict": "data/mol_dict",
+    "graph_dict": "data/ic50_graph_dict"
+  }
+}

@@ -1,0 +1,123 @@
+﻿target_id,tier,organism,herbicide_id,herbicide_en,chem_family,is_censored,pActivity_exp,n_measurements,assay_metrics,provenance
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG00283,Metsulfuron-methyl,SU,0,7.6364,1,Ki,ecAHASII_WT__HBLIG00283
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG00293,Sulfometuron-methyl,SU,0,6.5331,1,Ki,ecAHASII_WT__HBLIG00293
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG00739,Cinosulfuron,SU,0,6.0585,1,Ki,ecAHASII_WT__HBLIG00739
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG01544,Ethoxysulfuron,SU,0,5.4449,1,Ki,ecAHASII_WT__HBLIG01544
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG01897,Sulfosulfuron,SU,0,5.9031,1,Ki,ecAHASII_WT__HBLIG01897
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG02040,Bispyribac-sodium,PTB,0,4.6198,1,Ki,ecAHASII_WT__HBLIG02040
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG02232,Propoxycarbazone-sodium,SCT,0,5.3565,1,Ki,ecAHASII_WT__HBLIG02232
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG02317,Nicosulfuron,SU,0,7.1209,1,Ki,ecAHASII_WT__HBLIG02317
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG02474,Flumetsulam,TP,0,5.7328,1,Ki,ecAHASII_WT__HBLIG02474
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG03500,Florasulam,TP,0,4.9872,1,Ki,ecAHASII_WT__HBLIG03500
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG03504,Flucarbazone-sodium,SCT,0,5.2612,1,Ki,ecAHASII_WT__HBLIG03504
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG03812,Chlorsulfuron,SU,0,6.4881,1,Ki,ecAHASII_WT__HBLIG03812
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG04376,Ethametsulfuron-methyl,SU,0,7.3344,1,Ki,ecAHASII_WT__HBLIG04376
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG05531,Bensulfuron-methyl,SU,0,4.9469,1,Ki,ecAHASII_WT__HBLIG05531
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG06146,Pyrithiobac-sodium,PTB,0,4.2684,1,Ki,ecAHASII_WT__HBLIG06146
+TGT_B01,Bacteria,Escherichia coli AHAS II,HBLIG07918,Chlorimuron-ethyl,SU,0,7.6556,1,Ki,ecAHASII_WT__HBLIG07918
+TGT_B01,Bacteria,Escherichia coli AHAS II,penoxsulam,Penoxsulam,TP,0,7.065,1,Ki,ecAHASII_WT__penoxsulam
+TGT_B02,Bacteria,Escherichia coli AHAS I,HBLIG03812,Chlorsulfuron,SU,0,3.32,1,Ki,HBPROT_EXP1_P00893__HBLIG03812
+TGT_B02,Bacteria,Escherichia coli AHAS I,HBLIG07918,Chlorimuron-ethyl,SU,0,3.3,1,Ki,HBPROT_EXP1_P00893__HBLIG07918
+TGT_B03,Bacteria,Escherichia coli AHAS III,HBLIG02474,Flumetsulam,TP,0,3.22,1,Ki,HBPROT_EXP1_P08142__HBLIG02474
+TGT_B03,Bacteria,Escherichia coli AHAS III,HBLIG03812,Chlorsulfuron,SU,0,3.81,1,Ki,HBPROT_EXP1_P08142__HBLIG03812
+TGT_B03,Bacteria,Escherichia coli AHAS III,HBLIG07918,Chlorimuron-ethyl,SU,0,3.73,1,Ki,HBPROT_EXP1_P08142__HBLIG07918
+TGT_B11,Bacteria,Bacillus subtilis IlvB,HBLIG02040,Bispyribac-sodium,PTB,0,2.87,1,Ki,HBPROT_EXP1_P37251__HBLIG02040
+TGT_B11,Bacteria,Bacillus subtilis IlvB,HBLIG02474,Flumetsulam,TP,0,3.94,1,Ki,HBPROT_EXP1_P37251__HBLIG02474
+TGT_B11,Bacteria,Bacillus subtilis IlvB,HBLIG03812,Chlorsulfuron,SU,0,4.78,1,Ki,HBPROT_EXP1_P37251__HBLIG03812
+TGT_B11,Bacteria,Bacillus subtilis IlvB,HBLIG07918,Chlorimuron-ethyl,SU,0,2.94,1,Ki,HBPROT_EXP1_P37251__HBLIG07918
+TGT_B14,Bacteria,Mycobacterium tuberculosis,HBLIG00293,Sulfometuron-methyl,SU,0,6.12,1,IC50,PubChem_AID|PMID:24703230
+TGT_B14,Bacteria,Mycobacterium tuberculosis,HBLIG03500,Florasulam,TP,0,7.699,1,Ki,PubMed_Abstract|PMID:40214257_ACSInfectDis2025
+TGT_C01,Crop_WT,Oryza sativa (WT),HBLIG01788,Imazapyr,IMI,0,8.68585,2,I50,PMC7489537_Table4|DOI:10.1371/journal.pone.0227397
+TGT_C01,Crop_WT,Oryza sativa (WT),HBLIG02317,Nicosulfuron,SU,0,7.1611,1,I50,PMC12494517_Table2|DOI:10.1186/s12284-025-00845-w
+TGT_C01,Crop_WT,Oryza sativa (WT),HBLIG03504,Flucarbazone-sodium,SCT,0,8.0711,1,I50,PMC12494517_Table2|DOI:10.1186/s12284-025-00845-w
+TGT_C01,Crop_WT,Oryza sativa (WT),Imazapic,Imazapic,IMI,0,8.8452,2,I50,PMC7489537_Table4|DOI:10.1371/journal.pone.0227397
+TGT_C01,Crop_WT,Oryza sativa (WT),Imazethapyr,Imazethapyr,IMI,0,6.137,1,I50,PMC12494517_Table2|DOI:10.1186/s12284-025-00845-w
+TGT_C02,Crop_WT,Triticum aestivum (WT),HBLIG01788,Imazapyr,IMI,0,5.1612,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_C02,Crop_WT,Triticum aestivum (WT),HBLIG02040,Bispyribac-sodium,PTB,0,5.3565,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_C02,Crop_WT,Triticum aestivum (WT),HBLIG03500,Florasulam,TP,0,6.0458,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_C02,Crop_WT,Triticum aestivum (WT),HBLIG03504,Flucarbazone-sodium,SCT,0,5.5229,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_C02,Crop_WT,Triticum aestivum (WT),HBLIG03641,Imazaquin,IMI,0,5.6198,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_C02,Crop_WT,Triticum aestivum (WT),Imazamox,Imazamox,IMI,0,5.4202,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_C02,Crop_WT,Triticum aestivum (WT),Tribenuron-methyl,Tribenuron-methyl,SU,0,5.5376,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_C04,Crop_WT,Zea mays (WT),HBLIG03641,Imazaquin,IMI,0,4.9281,2,IC50,CHEMBL3080215|DOI:10.1584/jpestics.22.6 || PubChem_CID54739_MaizeALS
+TGT_C04,Crop_WT,Zea mays (WT),HBLIG05531,Bensulfuron-methyl,SU,0,6.699,2,IC50,CHEMBL3080215|DOI:10.1584/jpestics.22.6 || PubChem_CID54960_MaizeALS
+TGT_C09,Crop_WT,Nicotiana tabacum (WT),HBLIG02474,Flumetsulam,TP,0,7.5003,1,IC50,CHEMBL3082458|DOI:10.1006/bbrc.1999.0708
+TGT_CR1,Crop_Res,Triticum aestivum (S653N),HBLIG01788,Imazapyr,IMI,0,3.753,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_CR1,Crop_Res,Triticum aestivum (S653N),HBLIG02040,Bispyribac-sodium,PTB,0,5.3279,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_CR1,Crop_Res,Triticum aestivum (S653N),HBLIG03500,Florasulam,TP,0,5.8861,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_CR1,Crop_Res,Triticum aestivum (S653N),HBLIG03504,Flucarbazone-sodium,SCT,0,5.6383,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_CR1,Crop_Res,Triticum aestivum (S653N),HBLIG03641,Imazaquin,IMI,0,4.0526,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_CR1,Crop_Res,Triticum aestivum (S653N),Imazamox,Imazamox,IMI,0,3.5029,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_CR1,Crop_Res,Triticum aestivum (S653N),Tribenuron-methyl,Tribenuron-methyl,SU,0,5.6198,1,I50,PMC5665993_Table2|DOI:10.1038/s41598-017-13874-3
+TGT_CR3,Crop_Res,Oryza sativa (W574L+S653I),HBLIG02317,Nicosulfuron,SU,0,5.4246,1,I50,PMC12494517_Table2|DOI:10.1186/s12284-025-00845-w
+TGT_CR3,Crop_Res,Oryza sativa (W574L+S653I),HBLIG03504,Flucarbazone-sodium,SCT,0,7.7102,1,I50,PMC12494517_Table2|DOI:10.1186/s12284-025-00845-w
+TGT_CR3,Crop_Res,Oryza sativa (W574L+S653I),Imazethapyr,Imazethapyr,IMI,0,2.5129,1,I50,PMC12494517_Table2|DOI:10.1186/s12284-025-00845-w
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG00293,Sulfometuron-methyl,SU,0,7.2941,1,Ki,CHEMBL2311498|PMID:23237384
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG01544,Ethoxysulfuron,SU,0,7.1938,1,Ki,CHEMBL2311498|PMID:23237384
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG03812,Chlorsulfuron,SU,0,6.8962,1,Ki,CHEMBL2311498|PMID:23237384
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG04376,Ethametsulfuron-methyl,SU,0,6.4609,1,Ki,CHEMBL2311498|PMID:23237384
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG05531,Bensulfuron-methyl,SU,0,8.3565,1,Ki,CHEMBL2311498|PMID:23237384
+TGT_F01,Fungi,Saccharomyces cerevisiae,HBLIG07918,Chlorimuron-ethyl,SU,0,8.4815,1,Ki,CHEMBL2311498|PMID:23237384
+TGT_F01,Fungi,Saccharomyces cerevisiae,Pyrazosulfuron-ethyl,Pyrazosulfuron-ethyl,SU,0,7.4949,1,Ki,CHEMBL2311498|PMID:23237384
+TGT_F01,Fungi,Saccharomyces cerevisiae,Tribenuron-methyl,Tribenuron-methyl,SU,0,6.3979,1,Ki,CHEMBL2311498|PMID:23237384
+TGT_F02,Fungi,Candida albicans,HBLIG00293,Sulfometuron-methyl,SU,0,6.2007,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG01544,Ethoxysulfuron,SU,0,7.1593,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG02040,Bispyribac-sodium,PTB,0,5.585,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG02232,Propoxycarbazone-sodium,SCT,0,6.3152,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG02474,Flumetsulam,TP,0,6.1118,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG03500,Florasulam,TP,0,7.9957,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG03641,Imazaquin,IMI,0,3.1451,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG03812,Chlorsulfuron,SU,0,6.2441,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG04376,Ethametsulfuron-methyl,SU,0,6.1831,1,Ki,PubChem_AID|PMID:23237384
+TGT_F02,Fungi,Candida albicans,HBLIG05531,Bensulfuron-methyl,SU,0,7.5243,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG06146,Pyrithiobac-sodium,PTB,0,3.3947,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,HBLIG07918,Chlorimuron-ethyl,SU,0,7.6144,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,Imazethapyr,Imazethapyr,IMI,0,2.3665,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,Metosulam,Metosulam,TP,0,9.0969,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,Pyrazosulfuron-ethyl,Pyrazosulfuron-ethyl,SU,0,6.6737,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F02,Fungi,Candida albicans,Tribenuron-methyl,Tribenuron-methyl,SU,0,5.786,1,Ki,PubChem_AID|PMID:23237384
+TGT_F02,Fungi,Candida albicans,penoxsulam,Penoxsulam,TP,0,8.6198,1,Ki,PMC8548585_Table1|PMID:30249642
+TGT_F03,Fungi,Schizosaccharomyces pombe Ilv1,HBLIG02040,Bispyribac-sodium,PTB,0,5.12,1,Ki,HBPROT_EXP1_P36620__HBLIG02040
+TGT_F03,Fungi,Schizosaccharomyces pombe Ilv1,HBLIG02474,Flumetsulam,TP,0,3.95,1,Ki,HBPROT_EXP1_P36620__HBLIG02474
+TGT_F03,Fungi,Schizosaccharomyces pombe Ilv1,HBLIG03812,Chlorsulfuron,SU,0,6.11,1,Ki,HBPROT_EXP1_P36620__HBLIG03812
+TGT_F03,Fungi,Schizosaccharomyces pombe Ilv1,HBLIG07918,Chlorimuron-ethyl,SU,0,8.15,1,Ki,HBPROT_EXP1_P36620__HBLIG07918
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG01788,Imazapyr,IMI,0,4.08,1,Ki,HBPROT00121__HBLIG01788
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG02040,Bispyribac-sodium,PTB,0,6.87,1,Ki,HBPROT00121__HBLIG02040
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG02117,Amidosulfuron,SU,0,5.3925,1,Ki,atAHAS_WT__HBLIG02117
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG02232,Propoxycarbazone-sodium,SCT,0,6.5017,1,Ki,atAHAS_WT__HBLIG02232
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG02474,Flumetsulam,TP,0,5.5,1,Ki,HBPROT00121__HBLIG02474
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG03504,Flucarbazone-sodium,SCT,0,7.2328,1,Ki,atAHAS_WT__HBLIG03504
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG03641,Imazaquin,IMI,0,5.466,1,Ki,HBPROT00121__HBLIG03641
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG03812,Chlorsulfuron,SU,0,6.81,1,Ki,HBPROT00121__HBLIG03812
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG06146,Pyrithiobac-sodium,PTB,0,6.7471,1,Ki,PMC9188596_Table1|PMID:35690625
+TGT_W01,Weed_WT,Arabidopsis thaliana,HBLIG07918,Chlorimuron-ethyl,SU,0,7.1249,1,Ki,PMC9188596_Table1|PMID:35690625
+TGT_W01,Weed_WT,Arabidopsis thaliana,Metosulam,Metosulam,TP,0,7.5376,1,Ki,PMC9188596_Table1|PMID:35690625
+TGT_W01,Weed_WT,Arabidopsis thaliana,penoxsulam,Penoxsulam,TP,0,8.7212,1,Ki,PMC9188596_Table1|PMID:35690625
+TGT_W07,Weed_WT,Cyperus difformis (WT),HBLIG05531,Bensulfuron-methyl,SU,0,7.3979,1,I50,PMC13631945_Table2|DOI:10.3389/fpls.2026.1932845
+TGT_W07,Weed_WT,Cyperus difformis (WT),Pyrazosulfuron-ethyl,Pyrazosulfuron-ethyl,SU,0,6.9208,1,I50,PMC13631945_Table2|DOI:10.3389/fpls.2026.1932845
+TGT_W08,Weed_WT,Echinochloa crus-galli (WT),penoxsulam,Penoxsulam,TP,0,6.9266000000000005,2,I50;IC50,PMC11625580_Table3|DOI:10.3389/fpls.2024.1488976 || PMC12424613_Table4|DOI:10.7717/peerj.19973
+TGT_W09,Weed_WT,Lolium rigidum (WT),HBLIG03812,Chlorsulfuron,SU,0,7.5229,4,IC50,CHEMBL3065946|DOI:10.1016/j.cropro.2012.03.002 || CHEMBL3066388|DOI:10.1016/j.cropro.2012.03.002 || CHEMBL3066390|DOI:10.1016/j.cropro.2012.03.002
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),HBLIG01788,Imazapyr,IMI,0,5.1651,1,IC50,CHEMBL3078294|DOI:10.1002/ps.3278
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),HBLIG02474,Flumetsulam,TP,0,5.7804,1,IC50,CHEMBL3078294|DOI:10.1002/ps.3278
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),HBLIG03812,Chlorsulfuron,SU,0,8.1549,1,IC50,CHEMBL3078294|DOI:10.1002/ps.3278
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),Imazamox,Imazamox,IMI,0,5.3209,1,IC50,CHEMBL3078294|DOI:10.1002/ps.3278
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),Imazethapyr,Imazethapyr,IMI,0,5.8687,1,IC50,CHEMBL3078294|DOI:10.1002/ps.3278
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),Metosulam,Metosulam,TP,1,9.0,1,IC50,CHEMBL3078294|DOI:10.1002/ps.3278
+TGT_W10,Weed_WT,Raphanus raphanistrum (WT),Sulfometuron,Sulfometuron-acid,SU,0,7.6383,1,IC50,CHEMBL3078294|DOI:10.1002/ps.3278
+TGT_WR1,Weed_Res,Raphanus raphanistrum (A122Y),HBLIG01788,Imazapyr,IMI,1,4.0,1,IC50,CHEMBL3078297|DOI:10.1002/ps.3278
+TGT_WR1,Weed_Res,Raphanus raphanistrum (A122Y),HBLIG02474,Flumetsulam,TP,1,4.0,1,IC50,CHEMBL3078297|DOI:10.1002/ps.3278
+TGT_WR1,Weed_Res,Raphanus raphanistrum (A122Y),HBLIG03812,Chlorsulfuron,SU,1,4.0,1,IC50,CHEMBL3078297|DOI:10.1002/ps.3278
+TGT_WR1,Weed_Res,Raphanus raphanistrum (A122Y),Imazamox,Imazamox,IMI,1,4.0,1,IC50,CHEMBL3078297|DOI:10.1002/ps.3278
+TGT_WR1,Weed_Res,Raphanus raphanistrum (A122Y),Imazethapyr,Imazethapyr,IMI,1,3.0,1,IC50,CHEMBL3078297|DOI:10.1002/ps.3278
+TGT_WR1,Weed_Res,Raphanus raphanistrum (A122Y),Metosulam,Metosulam,TP,0,4.0269,1,IC50,CHEMBL3078297|DOI:10.1002/ps.3278
+TGT_WR1,Weed_Res,Raphanus raphanistrum (A122Y),Sulfometuron,Sulfometuron-acid,SU,1,4.0,1,IC50,CHEMBL3078297|DOI:10.1002/ps.3278
+TGT_WR2,Weed_Res,Lolium rigidum (P197S),HBLIG03812,Chlorsulfuron,SU,0,5.8013,1,IC50,CHEMBL3065938|DOI:10.1016/j.cropro.2012.03.002
+TGT_WR3,Weed_Res,Lolium rigidum (P197L),HBLIG03812,Chlorsulfuron,SU,0,5.2809,2,IC50,CHEMBL3065943|DOI:10.1016/j.cropro.2012.03.002 || CHEMBL3066389|DOI:10.1016/j.cropro.2012.03.002
+TGT_WR5,Weed_Res,Echinochloa crus-galli (P197H),penoxsulam,Penoxsulam,TP,0,7.9281,1,I50,PMC11625580_Table3|DOI:10.3389/fpls.2024.1488976
+TGT_WR6,Weed_Res,Cyperus difformis (D376E),HBLIG05531,Bensulfuron-methyl,SU,0,3.7472,1,I50,PMC13631945_Table2|DOI:10.3389/fpls.2026.1932845
+TGT_WR6,Weed_Res,Cyperus difformis (D376E),Pyrazosulfuron-ethyl,Pyrazosulfuron-ethyl,SU,0,4.7373,1,I50,PMC13631945_Table2|DOI:10.3389/fpls.2026.1932845
+TGT_WR8,Weed_Res,Euphorbia heterophylla (S653N),HBLIG02040,Bispyribac-sodium,PTB,0,3.5698,1,I50,PMC6817884_Table2|DOI:10.1038/s41598-019-51682-z
+TGT_WR8,Weed_Res,Euphorbia heterophylla (S653N),HBLIG03500,Florasulam,TP,0,3.1595,1,I50,PMC6817884_Table2|DOI:10.1038/s41598-019-51682-z
+TGT_WR8,Weed_Res,Euphorbia heterophylla (S653N),HBLIG03504,Flucarbazone-sodium,SCT,0,3.4458,1,I50,PMC6817884_Table2|DOI:10.1038/s41598-019-51682-z
+TGT_WR8,Weed_Res,Euphorbia heterophylla (S653N),HBLIG05531,Bensulfuron-methyl,SU,0,4.719,1,I50,PMC6817884_Table2|DOI:10.1038/s41598-019-51682-z
+TGT_WR8,Weed_Res,Euphorbia heterophylla (S653N),Imazamox,Imazamox,IMI,0,3.2689,1,I50,PMC6817884_Table2|DOI:10.1038/s41598-019-51682-z

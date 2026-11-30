@@ -1,0 +1,623 @@
+[
+  {
+    "rec_id": "PKT_00_At0_WT",
+    "mut_specs": [],
+    "n_muts": 0,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_01_M572V",
+    "mut_specs": [
+      "M572V"
+    ],
+    "n_muts": 1,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_02_M572V_S653A",
+    "mut_specs": [
+      "M572V",
+      "S653A"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_03_M572V_W574L",
+    "mut_specs": [
+      "M572V",
+      "W574L"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_04_M572V_S653A_G654N",
+    "mut_specs": [
+      "M572V",
+      "S653A",
+      "G654N"
+    ],
+    "n_muts": 3,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_05_A122Y",
+    "mut_specs": [
+      "A122Y"
+    ],
+    "n_muts": 1,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_06_P197S_M572V",
+    "mut_specs": [
+      "P197S",
+      "M572V"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_07_P197L_M572V",
+    "mut_specs": [
+      "P197L",
+      "M572V"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_08_P197L_M572V_S653A",
+    "mut_specs": [
+      "P197L",
+      "M572V",
+      "S653A"
+    ],
+    "n_muts": 3,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_09_P197H_M572V",
+    "mut_specs": [
+      "P197H",
+      "M572V"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_10_D376E_M572V",
+    "mut_specs": [
+      "D376E",
+      "M572V"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_11_A122G_S123G_M124G_plus5",
+    "mut_specs": [
+      "A122G",
+      "S123G",
+      "M124G",
+      "E125G",
+      "M572V",
+      "M650G",
+      "P652G",
+      "S653N"
+    ],
+    "n_muts": 8,
+    "n_gaps_gly_proxy": 10
+  },
+  {
+    "rec_id": "PKT_12_M572V_G654N",
+    "mut_specs": [
+      "M572V",
+      "G654N"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_13_M572L_M650L",
+    "mut_specs": [
+      "M572L",
+      "M650L"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_14_M124L_M572V",
+    "mut_specs": [
+      "M124L",
+      "M572V"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_15_M572V_S653N",
+    "mut_specs": [
+      "M572V",
+      "S653N"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_16_M572V_S653I",
+    "mut_specs": [
+      "M572V",
+      "S653I"
+    ],
+    "n_muts": 2,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_17_M572V_W574L_S653I",
+    "mut_specs": [
+      "M572V",
+      "W574L",
+      "S653I"
+    ],
+    "n_muts": 3,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_18_P197S_M572V_G654N",
+    "mut_specs": [
+      "P197S",
+      "M572V",
+      "G654N"
+    ],
+    "n_muts": 3,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_19_P197F_G654D_G655S",
+    "mut_specs": [
+      "P197F",
+      "G654D",
+      "G655S"
+    ],
+    "n_muts": 3,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_20_S123I_M124L_E125P_plus6",
+    "mut_specs": [
+      "S123I",
+      "M124L",
+      "E125P",
+      "R199S",
+      "M200A",
+      "Q260A",
+      "M572T",
+      "P652G",
+      "S653A"
+    ],
+    "n_muts": 9,
+    "n_gaps_gly_proxy": 1
+  },
+  {
+    "rec_id": "PKT_21_S123I_M124L_E125P_plus5",
+    "mut_specs": [
+      "S123I",
+      "M124L",
+      "E125P",
+      "R199T",
+      "M200A",
+      "Q260A",
+      "M572T",
+      "S653A"
+    ],
+    "n_muts": 8,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_22_S123I_M124L_E125P_plus8",
+    "mut_specs": [
+      "S123I",
+      "M124L",
+      "E125P",
+      "P197A",
+      "R199S",
+      "M200A",
+      "T203S",
+      "Q260A",
+      "M572T",
+      "M650F",
+      "S653G"
+    ],
+    "n_muts": 11,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_23_S123I_M124L_E125P_plus7",
+    "mut_specs": [
+      "S123I",
+      "M124L",
+      "E125P",
+      "P197A",
+      "R199N",
+      "M200L",
+      "T203S",
+      "Q260A",
+      "M572E",
+      "S653A"
+    ],
+    "n_muts": 10,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_24_S123I_E125P_P197S_plus7",
+    "mut_specs": [
+      "S123I",
+      "E125P",
+      "P197S",
+      "R199P",
+      "M200F",
+      "Q260G",
+      "M572R",
+      "Y579F",
+      "M650L",
+      "S653P"
+    ],
+    "n_muts": 10,
+    "n_gaps_gly_proxy": 1
+  },
+  {
+    "rec_id": "PKT_25_S123V_M124L_E125D_plus10",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125D",
+      "P197A",
+      "R199S",
+      "M200L",
+      "T203Y",
+      "Q260N",
+      "G380N",
+      "M572K",
+      "F578I",
+      "P652I",
+      "S653R"
+    ],
+    "n_muts": 13,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_26_A122S_S123I_M124L_plus8",
+    "mut_specs": [
+      "A122S",
+      "S123I",
+      "M124L",
+      "E125P",
+      "T167C",
+      "R199S",
+      "Q260T",
+      "M570L",
+      "M572H",
+      "W574Q",
+      "S653P"
+    ],
+    "n_muts": 11,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_27_S123V_M124L_E125D_plus10",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125D",
+      "P197A",
+      "R199S",
+      "M200L",
+      "T203Y",
+      "Q260P",
+      "G380N",
+      "M572K",
+      "F578I",
+      "P652I",
+      "S653R"
+    ],
+    "n_muts": 13,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_28_S123V_M124L_E125D_plus10",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125D",
+      "P197M",
+      "R199N",
+      "M200L",
+      "T203S",
+      "Q260N",
+      "G380N",
+      "M572K",
+      "F578I",
+      "P652I",
+      "S653R"
+    ],
+    "n_muts": 13,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_29_S123L_M124L_E125H_plus8",
+    "mut_specs": [
+      "S123L",
+      "M124L",
+      "E125H",
+      "R199N",
+      "Q260T",
+      "G380N",
+      "M572R",
+      "F578Q",
+      "P652I",
+      "S653R",
+      "G654D"
+    ],
+    "n_muts": 11,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_30_S123V_M124L_E125D_plus10",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125D",
+      "P197A",
+      "R199S",
+      "M200L",
+      "T203Y",
+      "Q260D",
+      "G380N",
+      "M572K",
+      "F578I",
+      "P652I",
+      "S653Q"
+    ],
+    "n_muts": 13,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_31_S123V_M124L_E125D_plus10",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125D",
+      "P197A",
+      "R199S",
+      "M200L",
+      "T203Y",
+      "Q260K",
+      "G380N",
+      "M572K",
+      "F578I",
+      "P652I",
+      "S653Q"
+    ],
+    "n_muts": 13,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_32_S123V_M124L_E125D_plus11",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125D",
+      "P197A",
+      "R199S",
+      "M200L",
+      "T203Y",
+      "Q260N",
+      "G380N",
+      "M572K",
+      "F578I",
+      "P652I",
+      "S653R",
+      "G654S"
+    ],
+    "n_muts": 14,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_33_S123V_M124L_E125D_plus11",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125D",
+      "P197S",
+      "R199S",
+      "M200L",
+      "T203Y",
+      "Q260N",
+      "G380N",
+      "M572K",
+      "F578I",
+      "P652I",
+      "S653R",
+      "G654D"
+    ],
+    "n_muts": 14,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_34_S123V_M124L_E125P_plus8",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125P",
+      "P197A",
+      "R199S",
+      "M200V",
+      "T203S",
+      "Q260T",
+      "M572R",
+      "P652A",
+      "S653P"
+    ],
+    "n_muts": 11,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_35_S123M_M124L_E125P_plus8",
+    "mut_specs": [
+      "S123M",
+      "M124L",
+      "E125P",
+      "P197G",
+      "R199L",
+      "M200S",
+      "T203K",
+      "Q260T",
+      "G380S",
+      "M572R",
+      "S653A"
+    ],
+    "n_muts": 11,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_36_S123V_M124L_E125P_plus7",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125P",
+      "P197G",
+      "R199G",
+      "M200L",
+      "Q260N",
+      "M572R",
+      "P652S",
+      "S653A"
+    ],
+    "n_muts": 10,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_37_S123V_M124L_E125P_plus7",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125P",
+      "P197G",
+      "R199G",
+      "M200L",
+      "M572R",
+      "P652G",
+      "S653A",
+      "G654A"
+    ],
+    "n_muts": 10,
+    "n_gaps_gly_proxy": 1
+  },
+  {
+    "rec_id": "PKT_38_S123V_M124L_E125L_plus6",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125L",
+      "P197G",
+      "R199S",
+      "M200L",
+      "M572R",
+      "P652A",
+      "S653A"
+    ],
+    "n_muts": 9,
+    "n_gaps_gly_proxy": 0
+  },
+  {
+    "rec_id": "PKT_39_S123V_M124L_E125P_plus7",
+    "mut_specs": [
+      "S123V",
+      "M124L",
+      "E125P",
+      "P197G",
+      "R199T",
+      "M200L",
+      "M572R",
+      "P652G",
+      "S653A",
+      "G654A"
+    ],
+    "n_muts": 10,
+    "n_gaps_gly_proxy": 1
+  },
+  {
+    "rec_id": "PKT_40_G121A_A122K_S123I_plus26",
+    "mut_specs": [
+      "G121A",
+      "A122K",
+      "S123I",
+      "M124D",
+      "E125A",
+      "Q195N",
+      "P197I",
+      "R199A",
+      "M200D",
+      "T203K",
+      "A205T",
+      "F206H",
+      "E208S",
+      "K256Q",
+      "Q260N",
+      "M351L",
+      "H352F",
+      "D376P",
+      "R377G",
+      "V485I",
+      "Q489A",
+      "M490I",
+      "G511Q",
+      "M572A",
+      "W574Q",
+      "F578K",
+      "M650G",
+      "P652G",
+      "S653G"
+    ],
+    "n_muts": 29,
+    "n_gaps_gly_proxy": 6
+  },
+  {
+    "rec_id": "PKT_41_A122H_S123L_M124F_plus25",
+    "mut_specs": [
+      "A122H",
+      "S123L",
+      "M124F",
+      "E125S",
+      "S168A",
+      "Q195R",
+      "V196A",
+      "R199L",
+      "M200R",
+      "T203M",
+      "A205S",
+      "F206L",
+      "K256M",
+      "Q260F",
+      "M351G",
+      "H352G",
+      "D376F",
+      "V485A",
+      "Q489G",
+      "M490S",
+      "M570L",
+      "V571E",
+      "M572K",
+      "W574P",
+      "F578L",
+      "M650G",
+      "P652G",
+      "S653G"
+    ],
+    "n_muts": 28,
+    "n_gaps_gly_proxy": 6
+  }
+]

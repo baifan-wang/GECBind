@@ -1,0 +1,77 @@
+{
+  "version": "docking_no_affinity_protein_overlap_v1",
+  "generated_at": "2026-08-19",
+  "removed_uniprot": [
+    "O00763",
+    "P0A6D3"
+  ],
+  "removed_pdb": [
+    "2pq9",
+    "3jrx"
+  ],
+  "split_source_rows": 563284,
+  "split_removed_rows": 912,
+  "split_retained_rows": 562372,
+  "files": {
+    "docking_train.csv": {
+      "source_rows": 450627,
+      "removed_rows": 714,
+      "retained_rows": 449913,
+      "removed_by_uniprot": {
+        "O00763": 392,
+        "P0A6D3": 322
+      },
+      "source_sha256": "72cb2cdf126273ad0272e43b496220bba5e94cb330b1ac925882ff09a82e5b22",
+      "output_sha256": "15eae10e456c864a9904c138702a225abf11b39ec80b797660b56a6294c0b149"
+    },
+    "docking_val.csv": {
+      "source_rows": 56329,
+      "removed_rows": 93,
+      "retained_rows": 56236,
+      "removed_by_uniprot": {
+        "O00763": 49,
+        "P0A6D3": 44
+      },
+      "source_sha256": "b5ebf0f0cf9e688f36b5afa7fd794af4db0462e2f15f86169920d43ebe25d7df",
+      "output_sha256": "4e1335d836cc0a6504aa62aa8c54785511ca38867dd952710dee25a0d229b309"
+    },
+    "docking_test.csv": {
+      "source_rows": 56328,
+      "removed_rows": 105,
+      "retained_rows": 56223,
+      "removed_by_uniprot": {
+        "O00763": 59,
+        "P0A6D3": 46
+      },
+      "source_sha256": "a0d6032ece290bf75c2154a9208d361acc4ce2ea18ee86ae5e51d282f59ea704",
+      "output_sha256": "9720fe3c153955d0d62ba1dae4ee8d69f7d929ebbf36bbf7d96e58ce715a5de8"
+    },
+    "merged_filtered.csv": {
+      "source_rows": 563284,
+      "removed_rows": 912,
+      "retained_rows": 562372,
+      "removed_by_pdb": {
+        "3jrx": 500,
+        "2pq9": 412
+      },
+      "source_sha256": "d59b8930bd2194ce41e38dfdcf068a1a3c9283ea5ae96ac35c2dbaf50ab22125",
+      "output_sha256": "ca7af26784de4d56f8232a9e460ee1192907044401beb1d094efac01384c0c2a"
+    }
+  },
+  "audit_files": {
+    "removed_rows_from_splits.csv": "774e00579e3a7f88a5ea5695e567a3b0d5e21cd52bc1060eb6e3e09d7a6c170e",
+    "removed_rows_merged_filtered.csv": "9432656af1a852e9c86d150c6e831a133721838e960312a2b2482170d23efe88"
+  },
+  "shared_artifacts_unchanged": [
+    "docking_data/graph_dict",
+    "docking_data/mol_dict",
+    "docking_data/refined-set_select_graph.tar"
+  ],
+  "validation": {
+    "target_uniprot_remaining_in_splits": 0,
+    "target_pdb_remaining_in_merged": 0,
+    "row_conservation": true,
+    "cleaned_merged_equals_cleaned_split_union": true,
+    "original_source_hashes_unchanged": true
+  }
+}
