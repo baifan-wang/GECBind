@@ -3,9 +3,9 @@
 Official frozen code, curated datasets, precomputed embeddings, trained model weights, and statistical reproduction package for the manuscript:
 
 > **GECBind: Graph–ESM–ChemBERTa Fusion with Docking-Score Pretraining and Censored Regression for *In Vitro* Herbicide Target-Site Inhibition and Mutational Resistance Prediction**  
-> Baifan Wang, Congwei Niu, and Zhen Xi\*  
+> Baifan Wang\*, Congwei Niu, and Zhen Xi  
 > *State Key Laboratory of Elemento-Organic Chemistry and Department of Chemical Biology, National Pesticide Engineering Research Center (Tianjin), Nankai University, No. 94 Weijin Road, Tianjin, 300071, China*  
-> *Corresponding author: Prof. Zhen Xi (E-mail: zhenxi@nankai.edu.cn; Tel: +86 022-23504782; Fax: +86 022-23504782)*
+> *Corresponding author: Baifan Wang (E-mail: baifan_wang@outlook.com; Tel: +86 022-23504782; Fax: +86 022-23504782)*
 
 ---
 
